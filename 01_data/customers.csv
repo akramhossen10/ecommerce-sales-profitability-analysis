@@ -1,0 +1,1201 @@
+Customer_ID,Customer_Name,Segment,City,State,Customer_Since
+C00001,Customer 0001,Small Business,Frankfurt,Hesse,2019-01-05
+C00002,Customer 0002,Consumer,Mannheim,Baden-Wuerttemberg,2022-01-31
+C00003,Customer 0003,Consumer,Hamburg,Hamburg,2022-05-04
+C00004,Customer 0004,Small Business,Frankfurt,Hesse,2021-02-12
+C00005,Customer 0005,Small Business,Stuttgart,Baden-Wuerttemberg,2021-05-26
+C00006,Customer 0006,Small Business,Dresden,Saxony,2021-09-18
+C00007,Customer 0007,Corporate,Munich,Bavaria,2021-06-02
+C00008,Customer 0008,Small Business,Nuremberg,Bavaria,2022-10-05
+C00009,Customer 0009,Small Business,Bonn,North Rhine-Westphalia,2019-02-16
+C00010,Customer 0010,Small Business,Dortmund,North Rhine-Westphalia,2021-05-16
+C00011,Customer 0011,Small Business,Berlin,Berlin,2021-04-02
+C00012,Customer 0012,Small Business,Cologne,North Rhine-Westphalia,2021-07-24
+C00013,Customer 0013,Small Business,Dortmund,North Rhine-Westphalia,2020-10-17
+C00014,Customer 0014,Consumer,Bremen,Bremen,2019-09-26
+C00015,Customer 0015,Corporate,Essen,North Rhine-Westphalia,2020-01-05
+C00016,Customer 0016,Corporate,Stuttgart,Baden-Wuerttemberg,2020-09-27
+C00017,Customer 0017,Small Business,Berlin,Berlin,2022-02-03
+C00018,Customer 0018,Small Business,Dortmund,North Rhine-Westphalia,2023-08-21
+C00019,Customer 0019,Small Business,Stuttgart,Baden-Wuerttemberg,2023-08-10
+C00020,Customer 0020,Small Business,Cologne,North Rhine-Westphalia,2020-10-18
+C00021,Customer 0021,Small Business,Essen,North Rhine-Westphalia,2019-04-30
+C00022,Customer 0022,Consumer,Dusseldorf,North Rhine-Westphalia,2021-04-10
+C00023,Customer 0023,Consumer,Hanover,Lower Saxony,2023-06-16
+C00024,Customer 0024,Small Business,Berlin,Berlin,2021-12-17
+C00025,Customer 0025,Corporate,Bremen,Bremen,2022-10-01
+C00026,Customer 0026,Consumer,Berlin,Berlin,2021-01-10
+C00027,Customer 0027,Corporate,Hanover,Lower Saxony,2023-02-06
+C00028,Customer 0028,Consumer,Leipzig,Saxony,2019-04-27
+C00029,Customer 0029,Small Business,Leipzig,Saxony,2021-03-01
+C00030,Customer 0030,Consumer,Munich,Bavaria,2022-02-24
+C00031,Customer 0031,Consumer,Mannheim,Baden-Wuerttemberg,2022-11-17
+C00032,Customer 0032,Consumer,Frankfurt,Hesse,2021-10-09
+C00033,Customer 0033,Small Business,Mannheim,Baden-Wuerttemberg,2023-07-23
+C00034,Customer 0034,Corporate,Stuttgart,Baden-Wuerttemberg,2021-12-17
+C00035,Customer 0035,Consumer,Dresden,Saxony,2020-09-25
+C00036,Customer 0036,Small Business,Dusseldorf,North Rhine-Westphalia,2020-05-27
+C00037,Customer 0037,Corporate,Essen,North Rhine-Westphalia,2023-11-10
+C00038,Customer 0038,Corporate,Hanover,Lower Saxony,2021-03-12
+C00039,Customer 0039,Consumer,Bonn,North Rhine-Westphalia,2022-01-24
+C00040,Customer 0040,Consumer,Leipzig,Saxony,2023-07-20
+C00041,Customer 0041,Corporate,Munich,Bavaria,2022-02-15
+C00042,Customer 0042,Small Business,Berlin,Berlin,2020-07-13
+C00043,Customer 0043,Small Business,Leipzig,Saxony,2023-06-13
+C00044,Customer 0044,Consumer,Leipzig,Saxony,2020-05-02
+C00045,Customer 0045,Small Business,Munich,Bavaria,2022-06-14
+C00046,Customer 0046,Consumer,Hamburg,Hamburg,2021-06-15
+C00047,Customer 0047,Consumer,Munich,Bavaria,2022-07-19
+C00048,Customer 0048,Consumer,Bremen,Bremen,2022-04-27
+C00049,Customer 0049,Corporate,Leipzig,Saxony,2020-12-04
+C00050,Customer 0050,Consumer,Mannheim,Baden-Wuerttemberg,2023-01-10
+C00051,Customer 0051,Small Business,Frankfurt,Hesse,2020-08-03
+C00052,Customer 0052,Consumer,Mannheim,Baden-Wuerttemberg,2021-02-28
+C00053,Customer 0053,Corporate,Mannheim,Baden-Wuerttemberg,2021-05-10
+C00054,Customer 0054,Consumer,Dusseldorf,North Rhine-Westphalia,2019-09-04
+C00055,Customer 0055,Small Business,Cologne,North Rhine-Westphalia,2022-01-04
+C00056,Customer 0056,Corporate,Dresden,Saxony,2019-06-03
+C00057,Customer 0057,Corporate,Dresden,Saxony,2023-08-07
+C00058,Customer 0058,Small Business,Bonn,North Rhine-Westphalia,2022-12-29
+C00059,Customer 0059,Small Business,Hamburg,Hamburg,2021-09-23
+C00060,Customer 0060,Consumer,Cologne,North Rhine-Westphalia,2022-01-14
+C00061,Customer 0061,Small Business,Nuremberg,Bavaria,2020-11-27
+C00062,Customer 0062,Consumer,Bremen,Bremen,2022-08-01
+C00063,Customer 0063,Consumer,Leipzig,Saxony,2022-05-28
+C00064,Customer 0064,Small Business,Dusseldorf,North Rhine-Westphalia,2021-12-28
+C00065,Customer 0065,Consumer,Bonn,North Rhine-Westphalia,2021-12-06
+C00066,Customer 0066,Consumer,Dresden,Saxony,2021-10-05
+C00067,Customer 0067,Corporate,Dortmund,North Rhine-Westphalia,2019-04-04
+C00068,Customer 0068,Consumer,Leipzig,Saxony,2023-11-09
+C00069,Customer 0069,Small Business,Bonn,North Rhine-Westphalia,2021-08-15
+C00070,Customer 0070,Consumer,Cologne,North Rhine-Westphalia,2021-10-08
+C00071,Customer 0071,Consumer,Berlin,Berlin,2020-03-28
+C00072,Customer 0072,Consumer,Leipzig,Saxony,2022-05-12
+C00073,Customer 0073,Corporate,Dresden,Saxony,2021-06-30
+C00074,Customer 0074,Consumer,Mannheim,Baden-Wuerttemberg,2019-08-06
+C00075,Customer 0075,Consumer,Nuremberg,Bavaria,2020-04-18
+C00076,Customer 0076,Corporate,Stuttgart,Baden-Wuerttemberg,2020-03-07
+C00077,Customer 0077,Corporate,Berlin,Berlin,2019-12-07
+C00078,Customer 0078,Corporate,Dortmund,North Rhine-Westphalia,2020-07-04
+C00079,Customer 0079,Corporate,Essen,North Rhine-Westphalia,2023-06-24
+C00080,Customer 0080,Consumer,Mannheim,Baden-Wuerttemberg,2022-08-05
+C00081,Customer 0081,Corporate,Dusseldorf,North Rhine-Westphalia,2022-07-01
+C00082,Customer 0082,Consumer,Dusseldorf,North Rhine-Westphalia,2023-10-24
+C00083,Customer 0083,Small Business,Hamburg,Hamburg,2019-12-23
+C00084,Customer 0084,Consumer,Bremen,Bremen,2019-01-23
+C00085,Customer 0085,Small Business,Hamburg,Hamburg,2023-11-21
+C00086,Customer 0086,Small Business,Mannheim,Baden-Wuerttemberg,2020-06-05
+C00087,Customer 0087,Consumer,Stuttgart,Baden-Wuerttemberg,2023-11-17
+C00088,Customer 0088,Consumer,Munich,Bavaria,2022-01-28
+C00089,Customer 0089,Small Business,Munich,Bavaria,2021-03-12
+C00090,Customer 0090,Small Business,Munich,Bavaria,2022-04-18
+C00091,Customer 0091,Corporate,Leipzig,Saxony,2022-05-31
+C00092,Customer 0092,Small Business,Cologne,North Rhine-Westphalia,2021-01-31
+C00093,Customer 0093,Small Business,Leipzig,Saxony,2023-08-10
+C00094,Customer 0094,Small Business,Hamburg,Hamburg,2020-03-17
+C00095,Customer 0095,Corporate,Munich,Bavaria,2023-06-20
+C00096,Customer 0096,Corporate,Bremen,Bremen,2021-02-07
+C00097,Customer 0097,Small Business,Dusseldorf,North Rhine-Westphalia,2021-10-12
+C00098,Customer 0098,Consumer,Bremen,Bremen,2022-09-10
+C00099,Customer 0099,Corporate,Dortmund,North Rhine-Westphalia,2020-05-30
+C00100,Customer 0100,Small Business,Frankfurt,Hesse,2021-11-05
+C00101,Customer 0101,Corporate,Essen,North Rhine-Westphalia,2021-03-02
+C00102,Customer 0102,Consumer,Bremen,Bremen,2019-12-02
+C00103,Customer 0103,Corporate,Berlin,Berlin,2023-11-18
+C00104,Customer 0104,Consumer,Cologne,North Rhine-Westphalia,2019-09-15
+C00105,Customer 0105,Small Business,Dusseldorf,North Rhine-Westphalia,2020-05-11
+C00106,Customer 0106,Consumer,Dortmund,North Rhine-Westphalia,2021-06-14
+C00107,Customer 0107,Consumer,Hanover,Lower Saxony,2019-06-09
+C00108,Customer 0108,Corporate,Leipzig,Saxony,2023-02-07
+C00109,Customer 0109,Consumer,Essen,North Rhine-Westphalia,2021-05-01
+C00110,Customer 0110,Small Business,Bonn,North Rhine-Westphalia,2023-08-15
+C00111,Customer 0111,Small Business,Essen,North Rhine-Westphalia,2020-11-20
+C00112,Customer 0112,Small Business,Berlin,Berlin,2023-08-26
+C00113,Customer 0113,Small Business,Essen,North Rhine-Westphalia,2020-01-15
+C00114,Customer 0114,Consumer,Cologne,North Rhine-Westphalia,2023-04-18
+C00115,Customer 0115,Consumer,Dortmund,North Rhine-Westphalia,2021-08-14
+C00116,Customer 0116,Small Business,Cologne,North Rhine-Westphalia,2020-11-21
+C00117,Customer 0117,Corporate,Frankfurt,Hesse,2022-12-21
+C00118,Customer 0118,Small Business,Essen,North Rhine-Westphalia,2023-06-25
+C00119,Customer 0119,Small Business,Dusseldorf,North Rhine-Westphalia,2022-07-15
+C00120,Customer 0120,Consumer,Bremen,Bremen,2023-05-20
+C00121,Customer 0121,Small Business,Dortmund,North Rhine-Westphalia,2022-12-11
+C00122,Customer 0122,Corporate,Mannheim,Baden-Wuerttemberg,2022-04-06
+C00123,Customer 0123,Consumer,Hamburg,Hamburg,2021-12-02
+C00124,Customer 0124,Corporate,Dresden,Saxony,2023-04-29
+C00125,Customer 0125,Consumer,Hamburg,Hamburg,2019-10-12
+C00126,Customer 0126,Consumer,Bremen,Bremen,2020-02-01
+C00127,Customer 0127,Consumer,Dortmund,North Rhine-Westphalia,2019-01-12
+C00128,Customer 0128,Small Business,Bonn,North Rhine-Westphalia,2023-06-19
+C00129,Customer 0129,Small Business,Dresden,Saxony,2022-08-18
+C00130,Customer 0130,Consumer,Berlin,Berlin,2022-06-30
+C00131,Customer 0131,Small Business,Munich,Bavaria,2020-05-13
+C00132,Customer 0132,Small Business,Frankfurt,Hesse,2021-01-23
+C00133,Customer 0133,Corporate,Hamburg,Hamburg,2019-02-04
+C00134,Customer 0134,Corporate,Frankfurt,Hesse,2020-12-27
+C00135,Customer 0135,Consumer,Frankfurt,Hesse,2021-04-28
+C00136,Customer 0136,Corporate,Essen,North Rhine-Westphalia,2019-03-31
+C00137,Customer 0137,Corporate,Hamburg,Hamburg,2021-02-14
+C00138,Customer 0138,Small Business,Dusseldorf,North Rhine-Westphalia,2020-08-27
+C00139,Customer 0139,Small Business,Leipzig,Saxony,2021-08-27
+C00140,Customer 0140,Corporate,Cologne,North Rhine-Westphalia,2023-06-14
+C00141,Customer 0141,Small Business,Dresden,Saxony,2021-10-18
+C00142,Customer 0142,Consumer,Frankfurt,Hesse,2020-02-22
+C00143,Customer 0143,Consumer,Stuttgart,Baden-Wuerttemberg,2019-04-25
+C00144,Customer 0144,Consumer,Dresden,Saxony,2020-09-08
+C00145,Customer 0145,Small Business,Stuttgart,Baden-Wuerttemberg,2022-05-04
+C00146,Customer 0146,Corporate,Bremen,Bremen,2021-04-05
+C00147,Customer 0147,Corporate,Leipzig,Saxony,2023-03-05
+C00148,Customer 0148,Small Business,Stuttgart,Baden-Wuerttemberg,2023-07-08
+C00149,Customer 0149,Corporate,Cologne,North Rhine-Westphalia,2023-02-25
+C00150,Customer 0150,Corporate,Hamburg,Hamburg,2022-01-03
+C00151,Customer 0151,Consumer,Leipzig,Saxony,2020-02-17
+C00152,Customer 0152,Corporate,Bonn,North Rhine-Westphalia,2022-10-31
+C00153,Customer 0153,Consumer,Essen,North Rhine-Westphalia,2022-12-14
+C00154,Customer 0154,Consumer,Leipzig,Saxony,2020-12-29
+C00155,Customer 0155,Corporate,Dusseldorf,North Rhine-Westphalia,2022-07-24
+C00156,Customer 0156,Corporate,Bremen,Bremen,2021-10-17
+C00157,Customer 0157,Corporate,Munich,Bavaria,2021-01-30
+C00158,Customer 0158,Small Business,Hanover,Lower Saxony,2020-11-06
+C00159,Customer 0159,Small Business,Nuremberg,Bavaria,2022-11-18
+C00160,Customer 0160,Consumer,Bremen,Bremen,2020-04-01
+C00161,Customer 0161,Corporate,Cologne,North Rhine-Westphalia,2021-07-08
+C00162,Customer 0162,Small Business,Stuttgart,Baden-Wuerttemberg,2019-07-11
+C00163,Customer 0163,Consumer,Dortmund,North Rhine-Westphalia,2021-01-08
+C00164,Customer 0164,Small Business,Cologne,North Rhine-Westphalia,2023-09-09
+C00165,Customer 0165,Corporate,Dresden,Saxony,2022-01-27
+C00166,Customer 0166,Corporate,Bremen,Bremen,2023-04-21
+C00167,Customer 0167,Corporate,Cologne,North Rhine-Westphalia,2021-09-04
+C00168,Customer 0168,Corporate,Dusseldorf,North Rhine-Westphalia,2021-10-05
+C00169,Customer 0169,Small Business,Hamburg,Hamburg,2019-04-06
+C00170,Customer 0170,Consumer,Dresden,Saxony,2023-08-15
+C00171,Customer 0171,Corporate,Dusseldorf,North Rhine-Westphalia,2020-10-24
+C00172,Customer 0172,Consumer,Dresden,Saxony,2022-04-28
+C00173,Customer 0173,Small Business,Bremen,Bremen,2023-10-26
+C00174,Customer 0174,Small Business,Bremen,Bremen,2019-02-06
+C00175,Customer 0175,Small Business,Cologne,North Rhine-Westphalia,2022-10-24
+C00176,Customer 0176,Small Business,Essen,North Rhine-Westphalia,2023-09-15
+C00177,Customer 0177,Small Business,Essen,North Rhine-Westphalia,2023-03-29
+C00178,Customer 0178,Corporate,Dresden,Saxony,2019-10-06
+C00179,Customer 0179,Small Business,Nuremberg,Bavaria,2019-08-05
+C00180,Customer 0180,Small Business,Essen,North Rhine-Westphalia,2021-05-16
+C00181,Customer 0181,Consumer,Frankfurt,Hesse,2021-05-22
+C00182,Customer 0182,Small Business,Dresden,Saxony,2022-07-20
+C00183,Customer 0183,Small Business,Nuremberg,Bavaria,2019-03-03
+C00184,Customer 0184,Small Business,Stuttgart,Baden-Wuerttemberg,2020-08-18
+C00185,Customer 0185,Corporate,Essen,North Rhine-Westphalia,2020-12-29
+C00186,Customer 0186,Corporate,Berlin,Berlin,2022-09-27
+C00187,Customer 0187,Consumer,Essen,North Rhine-Westphalia,2020-02-01
+C00188,Customer 0188,Small Business,Dresden,Saxony,2020-11-29
+C00189,Customer 0189,Corporate,Bremen,Bremen,2021-11-08
+C00190,Customer 0190,Corporate,Bonn,North Rhine-Westphalia,2019-06-26
+C00191,Customer 0191,Small Business,Dusseldorf,North Rhine-Westphalia,2023-06-24
+C00192,Customer 0192,Small Business,Mannheim,Baden-Wuerttemberg,2020-01-31
+C00193,Customer 0193,Small Business,Stuttgart,Baden-Wuerttemberg,2020-03-20
+C00194,Customer 0194,Corporate,Munich,Bavaria,2022-06-10
+C00195,Customer 0195,Consumer,Bremen,Bremen,2019-03-17
+C00196,Customer 0196,Small Business,Leipzig,Saxony,2019-09-22
+C00197,Customer 0197,Consumer,Essen,North Rhine-Westphalia,2020-03-30
+C00198,Customer 0198,Consumer,Dusseldorf,North Rhine-Westphalia,2020-12-18
+C00199,Customer 0199,Consumer,Berlin,Berlin,2021-01-04
+C00200,Customer 0200,Corporate,Leipzig,Saxony,2022-11-08
+C00201,Customer 0201,Corporate,Munich,Bavaria,2023-05-07
+C00202,Customer 0202,Small Business,Dresden,Saxony,2021-04-30
+C00203,Customer 0203,Small Business,Dusseldorf,North Rhine-Westphalia,2023-03-10
+C00204,Customer 0204,Corporate,Nuremberg,Bavaria,2022-10-22
+C00205,Customer 0205,Consumer,Nuremberg,Bavaria,2019-05-24
+C00206,Customer 0206,Small Business,Frankfurt,Hesse,2021-06-03
+C00207,Customer 0207,Consumer,Berlin,Berlin,2021-12-28
+C00208,Customer 0208,Consumer,Dresden,Saxony,2022-01-27
+C00209,Customer 0209,Small Business,Stuttgart,Baden-Wuerttemberg,2020-01-31
+C00210,Customer 0210,Consumer,Bonn,North Rhine-Westphalia,2021-11-14
+C00211,Customer 0211,Consumer,Leipzig,Saxony,2021-08-05
+C00212,Customer 0212,Consumer,Bonn,North Rhine-Westphalia,2021-06-09
+C00213,Customer 0213,Small Business,Bonn,North Rhine-Westphalia,2023-02-01
+C00214,Customer 0214,Corporate,Bremen,Bremen,2023-02-16
+C00215,Customer 0215,Small Business,Dresden,Saxony,2023-05-08
+C00216,Customer 0216,Consumer,Bonn,North Rhine-Westphalia,2022-03-20
+C00217,Customer 0217,Corporate,Mannheim,Baden-Wuerttemberg,2022-03-13
+C00218,Customer 0218,Consumer,Dortmund,North Rhine-Westphalia,2020-07-22
+C00219,Customer 0219,Small Business,Dortmund,North Rhine-Westphalia,2021-11-28
+C00220,Customer 0220,Small Business,Mannheim,Baden-Wuerttemberg,2019-04-19
+C00221,Customer 0221,Corporate,Leipzig,Saxony,2023-09-13
+C00222,Customer 0222,Consumer,Bonn,North Rhine-Westphalia,2021-12-01
+C00223,Customer 0223,Consumer,Essen,North Rhine-Westphalia,2022-04-24
+C00224,Customer 0224,Corporate,Dortmund,North Rhine-Westphalia,2021-07-23
+C00225,Customer 0225,Small Business,Bremen,Bremen,2020-02-02
+C00226,Customer 0226,Consumer,Munich,Bavaria,2022-05-31
+C00227,Customer 0227,Consumer,Frankfurt,Hesse,2020-09-25
+C00228,Customer 0228,Small Business,Nuremberg,Bavaria,2022-03-02
+C00229,Customer 0229,Small Business,Frankfurt,Hesse,2022-04-01
+C00230,Customer 0230,Consumer,Dusseldorf,North Rhine-Westphalia,2022-05-23
+C00231,Customer 0231,Corporate,Dresden,Saxony,2021-01-02
+C00232,Customer 0232,Small Business,Bremen,Bremen,2019-08-23
+C00233,Customer 0233,Corporate,Bonn,North Rhine-Westphalia,2020-10-19
+C00234,Customer 0234,Consumer,Hamburg,Hamburg,2021-01-20
+C00235,Customer 0235,Corporate,Dresden,Saxony,2020-08-10
+C00236,Customer 0236,Small Business,Berlin,Berlin,2021-10-29
+C00237,Customer 0237,Corporate,Nuremberg,Bavaria,2022-01-02
+C00238,Customer 0238,Corporate,Berlin,Berlin,2021-08-11
+C00239,Customer 0239,Corporate,Essen,North Rhine-Westphalia,2020-05-06
+C00240,Customer 0240,Small Business,Dresden,Saxony,2021-07-01
+C00241,Customer 0241,Corporate,Leipzig,Saxony,2022-06-30
+C00242,Customer 0242,Corporate,Leipzig,Saxony,2022-06-07
+C00243,Customer 0243,Corporate,Dresden,Saxony,2023-03-23
+C00244,Customer 0244,Corporate,Berlin,Berlin,2022-04-12
+C00245,Customer 0245,Small Business,Bremen,Bremen,2023-08-04
+C00246,Customer 0246,Small Business,Nuremberg,Bavaria,2022-04-06
+C00247,Customer 0247,Corporate,Stuttgart,Baden-Wuerttemberg,2019-06-19
+C00248,Customer 0248,Small Business,Frankfurt,Hesse,2022-11-17
+C00249,Customer 0249,Corporate,Berlin,Berlin,2021-08-03
+C00250,Customer 0250,Consumer,Berlin,Berlin,2021-03-05
+C00251,Customer 0251,Consumer,Dresden,Saxony,2020-09-25
+C00252,Customer 0252,Consumer,Bonn,North Rhine-Westphalia,2022-05-02
+C00253,Customer 0253,Corporate,Hamburg,Hamburg,2023-03-21
+C00254,Customer 0254,Corporate,Nuremberg,Bavaria,2019-01-29
+C00255,Customer 0255,Corporate,Dusseldorf,North Rhine-Westphalia,2022-04-03
+C00256,Customer 0256,Corporate,Bremen,Bremen,2022-12-16
+C00257,Customer 0257,Corporate,Nuremberg,Bavaria,2019-12-05
+C00258,Customer 0258,Corporate,Dresden,Saxony,2023-07-30
+C00259,Customer 0259,Corporate,Munich,Bavaria,2023-02-28
+C00260,Customer 0260,Small Business,Berlin,Berlin,2022-10-20
+C00261,Customer 0261,Corporate,Hamburg,Hamburg,2022-09-27
+C00262,Customer 0262,Small Business,Leipzig,Saxony,2020-05-14
+C00263,Customer 0263,Small Business,Munich,Bavaria,2023-08-08
+C00264,Customer 0264,Consumer,Hamburg,Hamburg,2020-05-25
+C00265,Customer 0265,Consumer,Leipzig,Saxony,2022-09-12
+C00266,Customer 0266,Small Business,Berlin,Berlin,2019-08-05
+C00267,Customer 0267,Consumer,Frankfurt,Hesse,2022-08-17
+C00268,Customer 0268,Corporate,Frankfurt,Hesse,2022-03-01
+C00269,Customer 0269,Small Business,Cologne,North Rhine-Westphalia,2021-12-29
+C00270,Customer 0270,Corporate,Dusseldorf,North Rhine-Westphalia,2022-06-29
+C00271,Customer 0271,Corporate,Dortmund,North Rhine-Westphalia,2022-12-09
+C00272,Customer 0272,Small Business,Stuttgart,Baden-Wuerttemberg,2020-03-20
+C00273,Customer 0273,Consumer,Cologne,North Rhine-Westphalia,2021-05-25
+C00274,Customer 0274,Consumer,Essen,North Rhine-Westphalia,2022-04-20
+C00275,Customer 0275,Corporate,Berlin,Berlin,2019-06-16
+C00276,Customer 0276,Corporate,Nuremberg,Bavaria,2019-04-01
+C00277,Customer 0277,Consumer,Dusseldorf,North Rhine-Westphalia,2020-12-14
+C00278,Customer 0278,Consumer,Leipzig,Saxony,2023-04-04
+C00279,Customer 0279,Small Business,Essen,North Rhine-Westphalia,2019-02-08
+C00280,Customer 0280,Small Business,Cologne,North Rhine-Westphalia,2022-02-23
+C00281,Customer 0281,Corporate,Hamburg,Hamburg,2023-01-14
+C00282,Customer 0282,Small Business,Dresden,Saxony,2019-06-22
+C00283,Customer 0283,Consumer,Hanover,Lower Saxony,2020-10-14
+C00284,Customer 0284,Consumer,Bremen,Bremen,2021-01-23
+C00285,Customer 0285,Corporate,Dresden,Saxony,2022-05-28
+C00286,Customer 0286,Corporate,Cologne,North Rhine-Westphalia,2023-07-20
+C00287,Customer 0287,Small Business,Hanover,Lower Saxony,2021-12-17
+C00288,Customer 0288,Small Business,Bonn,North Rhine-Westphalia,2023-08-11
+C00289,Customer 0289,Corporate,Frankfurt,Hesse,2020-04-20
+C00290,Customer 0290,Small Business,Stuttgart,Baden-Wuerttemberg,2020-03-31
+C00291,Customer 0291,Small Business,Dortmund,North Rhine-Westphalia,2021-04-08
+C00292,Customer 0292,Corporate,Mannheim,Baden-Wuerttemberg,2021-06-13
+C00293,Customer 0293,Small Business,Dresden,Saxony,2022-10-16
+C00294,Customer 0294,Corporate,Dortmund,North Rhine-Westphalia,2021-10-21
+C00295,Customer 0295,Consumer,Leipzig,Saxony,2020-01-22
+C00296,Customer 0296,Corporate,Dortmund,North Rhine-Westphalia,2019-12-14
+C00297,Customer 0297,Corporate,Leipzig,Saxony,2019-07-09
+C00298,Customer 0298,Corporate,Nuremberg,Bavaria,2020-05-19
+C00299,Customer 0299,Corporate,Berlin,Berlin,2022-04-29
+C00300,Customer 0300,Consumer,Bremen,Bremen,2023-03-12
+C00301,Customer 0301,Consumer,Mannheim,Baden-Wuerttemberg,2022-10-24
+C00302,Customer 0302,Corporate,Hanover,Lower Saxony,2022-12-03
+C00303,Customer 0303,Corporate,Bremen,Bremen,2021-04-03
+C00304,Customer 0304,Small Business,Dortmund,North Rhine-Westphalia,2021-07-17
+C00305,Customer 0305,Small Business,Berlin,Berlin,2021-07-22
+C00306,Customer 0306,Consumer,Dusseldorf,North Rhine-Westphalia,2022-02-14
+C00307,Customer 0307,Small Business,Leipzig,Saxony,2019-05-14
+C00308,Customer 0308,Corporate,Dresden,Saxony,2019-02-27
+C00309,Customer 0309,Small Business,Leipzig,Saxony,2023-04-29
+C00310,Customer 0310,Small Business,Mannheim,Baden-Wuerttemberg,2020-11-15
+C00311,Customer 0311,Corporate,Mannheim,Baden-Wuerttemberg,2020-11-02
+C00312,Customer 0312,Consumer,Berlin,Berlin,2019-06-22
+C00313,Customer 0313,Consumer,Essen,North Rhine-Westphalia,2021-03-25
+C00314,Customer 0314,Small Business,Nuremberg,Bavaria,2022-03-18
+C00315,Customer 0315,Corporate,Leipzig,Saxony,2019-03-21
+C00316,Customer 0316,Corporate,Hanover,Lower Saxony,2021-06-04
+C00317,Customer 0317,Corporate,Hanover,Lower Saxony,2022-05-21
+C00318,Customer 0318,Corporate,Bremen,Bremen,2019-07-22
+C00319,Customer 0319,Corporate,Bonn,North Rhine-Westphalia,2021-02-02
+C00320,Customer 0320,Corporate,Essen,North Rhine-Westphalia,2022-06-06
+C00321,Customer 0321,Consumer,Leipzig,Saxony,2023-08-27
+C00322,Customer 0322,Corporate,Dusseldorf,North Rhine-Westphalia,2022-06-04
+C00323,Customer 0323,Small Business,Cologne,North Rhine-Westphalia,2023-08-10
+C00324,Customer 0324,Consumer,Stuttgart,Baden-Wuerttemberg,2023-04-05
+C00325,Customer 0325,Small Business,Dusseldorf,North Rhine-Westphalia,2023-01-04
+C00326,Customer 0326,Corporate,Mannheim,Baden-Wuerttemberg,2022-11-26
+C00327,Customer 0327,Consumer,Essen,North Rhine-Westphalia,2019-02-16
+C00328,Customer 0328,Corporate,Dusseldorf,North Rhine-Westphalia,2022-06-10
+C00329,Customer 0329,Corporate,Leipzig,Saxony,2022-08-21
+C00330,Customer 0330,Corporate,Stuttgart,Baden-Wuerttemberg,2023-03-30
+C00331,Customer 0331,Small Business,Berlin,Berlin,2022-03-12
+C00332,Customer 0332,Corporate,Frankfurt,Hesse,2022-12-09
+C00333,Customer 0333,Consumer,Hamburg,Hamburg,2023-03-17
+C00334,Customer 0334,Small Business,Essen,North Rhine-Westphalia,2022-10-28
+C00335,Customer 0335,Small Business,Frankfurt,Hesse,2023-05-09
+C00336,Customer 0336,Consumer,Mannheim,Baden-Wuerttemberg,2022-07-06
+C00337,Customer 0337,Small Business,Berlin,Berlin,2020-10-17
+C00338,Customer 0338,Corporate,Essen,North Rhine-Westphalia,2020-04-15
+C00339,Customer 0339,Corporate,Mannheim,Baden-Wuerttemberg,2021-08-28
+C00340,Customer 0340,Consumer,Bremen,Bremen,2021-11-01
+C00341,Customer 0341,Corporate,Hamburg,Hamburg,2022-09-15
+C00342,Customer 0342,Consumer,Mannheim,Baden-Wuerttemberg,2021-01-05
+C00343,Customer 0343,Corporate,Munich,Bavaria,2021-02-22
+C00344,Customer 0344,Consumer,Mannheim,Baden-Wuerttemberg,2021-08-25
+C00345,Customer 0345,Consumer,Hamburg,Hamburg,2019-12-24
+C00346,Customer 0346,Small Business,Frankfurt,Hesse,2021-08-29
+C00347,Customer 0347,Consumer,Essen,North Rhine-Westphalia,2022-12-02
+C00348,Customer 0348,Consumer,Leipzig,Saxony,2020-10-29
+C00349,Customer 0349,Small Business,Dresden,Saxony,2020-01-08
+C00350,Customer 0350,Small Business,Leipzig,Saxony,2021-10-28
+C00351,Customer 0351,Corporate,Nuremberg,Bavaria,2022-02-19
+C00352,Customer 0352,Corporate,Bonn,North Rhine-Westphalia,2022-10-03
+C00353,Customer 0353,Corporate,Dresden,Saxony,2020-11-06
+C00354,Customer 0354,Small Business,Hamburg,Hamburg,2019-03-31
+C00355,Customer 0355,Consumer,Cologne,North Rhine-Westphalia,2023-07-30
+C00356,Customer 0356,Corporate,Dusseldorf,North Rhine-Westphalia,2020-11-28
+C00357,Customer 0357,Consumer,Munich,Bavaria,2022-09-01
+C00358,Customer 0358,Consumer,Leipzig,Saxony,2022-04-16
+C00359,Customer 0359,Consumer,Munich,Bavaria,2020-06-23
+C00360,Customer 0360,Corporate,Berlin,Berlin,2021-01-01
+C00361,Customer 0361,Small Business,Bonn,North Rhine-Westphalia,2021-05-18
+C00362,Customer 0362,Corporate,Mannheim,Baden-Wuerttemberg,2019-02-10
+C00363,Customer 0363,Consumer,Hamburg,Hamburg,2021-01-09
+C00364,Customer 0364,Small Business,Essen,North Rhine-Westphalia,2023-09-24
+C00365,Customer 0365,Small Business,Essen,North Rhine-Westphalia,2020-05-16
+C00366,Customer 0366,Consumer,Bonn,North Rhine-Westphalia,2021-08-16
+C00367,Customer 0367,Corporate,Leipzig,Saxony,2022-03-14
+C00368,Customer 0368,Corporate,Dusseldorf,North Rhine-Westphalia,2022-05-09
+C00369,Customer 0369,Small Business,Cologne,North Rhine-Westphalia,2021-07-17
+C00370,Customer 0370,Small Business,Leipzig,Saxony,2023-10-14
+C00371,Customer 0371,Corporate,Frankfurt,Hesse,2020-04-05
+C00372,Customer 0372,Consumer,Frankfurt,Hesse,2021-01-01
+C00373,Customer 0373,Consumer,Hamburg,Hamburg,2021-01-21
+C00374,Customer 0374,Small Business,Essen,North Rhine-Westphalia,2021-07-13
+C00375,Customer 0375,Corporate,Essen,North Rhine-Westphalia,2021-06-27
+C00376,Customer 0376,Corporate,Cologne,North Rhine-Westphalia,2023-05-01
+C00377,Customer 0377,Small Business,Essen,North Rhine-Westphalia,2023-04-20
+C00378,Customer 0378,Corporate,Nuremberg,Bavaria,2022-06-30
+C00379,Customer 0379,Corporate,Mannheim,Baden-Wuerttemberg,2020-01-25
+C00380,Customer 0380,Small Business,Munich,Bavaria,2023-06-06
+C00381,Customer 0381,Corporate,Hamburg,Hamburg,2021-06-01
+C00382,Customer 0382,Small Business,Bremen,Bremen,2019-09-13
+C00383,Customer 0383,Consumer,Dortmund,North Rhine-Westphalia,2020-12-09
+C00384,Customer 0384,Consumer,Munich,Bavaria,2020-03-25
+C00385,Customer 0385,Small Business,Berlin,Berlin,2019-01-10
+C00386,Customer 0386,Small Business,Dortmund,North Rhine-Westphalia,2021-04-03
+C00387,Customer 0387,Consumer,Hamburg,Hamburg,2021-03-08
+C00388,Customer 0388,Small Business,Mannheim,Baden-Wuerttemberg,2022-06-19
+C00389,Customer 0389,Corporate,Bonn,North Rhine-Westphalia,2022-06-28
+C00390,Customer 0390,Small Business,Stuttgart,Baden-Wuerttemberg,2021-05-26
+C00391,Customer 0391,Small Business,Dresden,Saxony,2021-10-25
+C00392,Customer 0392,Consumer,Mannheim,Baden-Wuerttemberg,2022-02-16
+C00393,Customer 0393,Corporate,Mannheim,Baden-Wuerttemberg,2021-10-12
+C00394,Customer 0394,Corporate,Dresden,Saxony,2020-01-09
+C00395,Customer 0395,Small Business,Bremen,Bremen,2021-12-24
+C00396,Customer 0396,Consumer,Cologne,North Rhine-Westphalia,2019-05-26
+C00397,Customer 0397,Corporate,Bremen,Bremen,2019-08-12
+C00398,Customer 0398,Corporate,Mannheim,Baden-Wuerttemberg,2022-06-16
+C00399,Customer 0399,Small Business,Nuremberg,Bavaria,2019-06-26
+C00400,Customer 0400,Corporate,Hamburg,Hamburg,2021-05-02
+C00401,Customer 0401,Corporate,Munich,Bavaria,2022-07-29
+C00402,Customer 0402,Corporate,Dortmund,North Rhine-Westphalia,2019-03-04
+C00403,Customer 0403,Corporate,Cologne,North Rhine-Westphalia,2022-05-25
+C00404,Customer 0404,Small Business,Berlin,Berlin,2021-04-06
+C00405,Customer 0405,Corporate,Bonn,North Rhine-Westphalia,2021-03-05
+C00406,Customer 0406,Consumer,Hamburg,Hamburg,2020-11-19
+C00407,Customer 0407,Small Business,Hanover,Lower Saxony,2023-01-24
+C00408,Customer 0408,Small Business,Mannheim,Baden-Wuerttemberg,2023-06-22
+C00409,Customer 0409,Consumer,Bonn,North Rhine-Westphalia,2019-04-15
+C00410,Customer 0410,Corporate,Dusseldorf,North Rhine-Westphalia,2022-01-27
+C00411,Customer 0411,Corporate,Frankfurt,Hesse,2020-05-25
+C00412,Customer 0412,Small Business,Bonn,North Rhine-Westphalia,2020-01-20
+C00413,Customer 0413,Consumer,Mannheim,Baden-Wuerttemberg,2020-02-09
+C00414,Customer 0414,Small Business,Berlin,Berlin,2021-04-02
+C00415,Customer 0415,Small Business,Leipzig,Saxony,2020-06-01
+C00416,Customer 0416,Corporate,Stuttgart,Baden-Wuerttemberg,2020-04-20
+C00417,Customer 0417,Small Business,Berlin,Berlin,2020-12-09
+C00418,Customer 0418,Consumer,Dresden,Saxony,2023-07-27
+C00419,Customer 0419,Consumer,Leipzig,Saxony,2021-02-09
+C00420,Customer 0420,Consumer,Bonn,North Rhine-Westphalia,2022-12-31
+C00421,Customer 0421,Corporate,Frankfurt,Hesse,2021-11-12
+C00422,Customer 0422,Small Business,Essen,North Rhine-Westphalia,2021-09-23
+C00423,Customer 0423,Corporate,Dortmund,North Rhine-Westphalia,2023-05-08
+C00424,Customer 0424,Corporate,Mannheim,Baden-Wuerttemberg,2020-11-07
+C00425,Customer 0425,Corporate,Leipzig,Saxony,2020-12-14
+C00426,Customer 0426,Corporate,Frankfurt,Hesse,2023-01-21
+C00427,Customer 0427,Small Business,Dusseldorf,North Rhine-Westphalia,2019-03-24
+C00428,Customer 0428,Consumer,Frankfurt,Hesse,2022-03-14
+C00429,Customer 0429,Corporate,Dortmund,North Rhine-Westphalia,2022-01-13
+C00430,Customer 0430,Small Business,Bremen,Bremen,2022-01-06
+C00431,Customer 0431,Consumer,Dortmund,North Rhine-Westphalia,2020-04-01
+C00432,Customer 0432,Small Business,Essen,North Rhine-Westphalia,2019-01-01
+C00433,Customer 0433,Small Business,Essen,North Rhine-Westphalia,2019-02-20
+C00434,Customer 0434,Consumer,Mannheim,Baden-Wuerttemberg,2020-11-15
+C00435,Customer 0435,Small Business,Bonn,North Rhine-Westphalia,2020-12-17
+C00436,Customer 0436,Corporate,Mannheim,Baden-Wuerttemberg,2023-12-01
+C00437,Customer 0437,Small Business,Bremen,Bremen,2023-01-09
+C00438,Customer 0438,Corporate,Nuremberg,Bavaria,2020-03-24
+C00439,Customer 0439,Consumer,Bremen,Bremen,2021-05-30
+C00440,Customer 0440,Small Business,Leipzig,Saxony,2020-05-02
+C00441,Customer 0441,Consumer,Nuremberg,Bavaria,2019-02-03
+C00442,Customer 0442,Consumer,Dresden,Saxony,2022-10-03
+C00443,Customer 0443,Small Business,Bremen,Bremen,2019-04-05
+C00444,Customer 0444,Small Business,Mannheim,Baden-Wuerttemberg,2021-12-31
+C00445,Customer 0445,Corporate,Nuremberg,Bavaria,2023-04-24
+C00446,Customer 0446,Corporate,Frankfurt,Hesse,2019-06-03
+C00447,Customer 0447,Consumer,Hamburg,Hamburg,2019-09-07
+C00448,Customer 0448,Consumer,Bremen,Bremen,2020-11-04
+C00449,Customer 0449,Consumer,Bonn,North Rhine-Westphalia,2020-03-13
+C00450,Customer 0450,Consumer,Bonn,North Rhine-Westphalia,2019-04-28
+C00451,Customer 0451,Corporate,Frankfurt,Hesse,2021-02-09
+C00452,Customer 0452,Consumer,Frankfurt,Hesse,2022-08-22
+C00453,Customer 0453,Corporate,Mannheim,Baden-Wuerttemberg,2019-09-25
+C00454,Customer 0454,Small Business,Bremen,Bremen,2021-12-13
+C00455,Customer 0455,Small Business,Nuremberg,Bavaria,2019-08-24
+C00456,Customer 0456,Corporate,Munich,Bavaria,2020-01-24
+C00457,Customer 0457,Corporate,Nuremberg,Bavaria,2021-09-16
+C00458,Customer 0458,Small Business,Mannheim,Baden-Wuerttemberg,2023-10-24
+C00459,Customer 0459,Small Business,Hamburg,Hamburg,2021-02-01
+C00460,Customer 0460,Consumer,Munich,Bavaria,2020-02-05
+C00461,Customer 0461,Consumer,Essen,North Rhine-Westphalia,2020-09-15
+C00462,Customer 0462,Corporate,Munich,Bavaria,2021-02-05
+C00463,Customer 0463,Small Business,Cologne,North Rhine-Westphalia,2022-08-19
+C00464,Customer 0464,Corporate,Cologne,North Rhine-Westphalia,2021-07-07
+C00465,Customer 0465,Small Business,Stuttgart,Baden-Wuerttemberg,2022-05-15
+C00466,Customer 0466,Consumer,Essen,North Rhine-Westphalia,2022-06-06
+C00467,Customer 0467,Corporate,Hamburg,Hamburg,2021-05-02
+C00468,Customer 0468,Corporate,Hamburg,Hamburg,2020-07-31
+C00469,Customer 0469,Corporate,Hanover,Lower Saxony,2019-03-16
+C00470,Customer 0470,Consumer,Dresden,Saxony,2020-03-10
+C00471,Customer 0471,Small Business,Leipzig,Saxony,2019-04-13
+C00472,Customer 0472,Small Business,Dresden,Saxony,2022-12-16
+C00473,Customer 0473,Consumer,Stuttgart,Baden-Wuerttemberg,2023-09-24
+C00474,Customer 0474,Consumer,Stuttgart,Baden-Wuerttemberg,2021-02-02
+C00475,Customer 0475,Small Business,Nuremberg,Bavaria,2021-01-07
+C00476,Customer 0476,Corporate,Leipzig,Saxony,2021-03-16
+C00477,Customer 0477,Consumer,Frankfurt,Hesse,2022-08-22
+C00478,Customer 0478,Small Business,Bonn,North Rhine-Westphalia,2019-04-08
+C00479,Customer 0479,Corporate,Dortmund,North Rhine-Westphalia,2021-03-08
+C00480,Customer 0480,Small Business,Dortmund,North Rhine-Westphalia,2022-09-20
+C00481,Customer 0481,Corporate,Berlin,Berlin,2021-05-08
+C00482,Customer 0482,Small Business,Essen,North Rhine-Westphalia,2020-03-10
+C00483,Customer 0483,Consumer,Stuttgart,Baden-Wuerttemberg,2020-03-22
+C00484,Customer 0484,Corporate,Bonn,North Rhine-Westphalia,2022-08-24
+C00485,Customer 0485,Small Business,Essen,North Rhine-Westphalia,2019-09-06
+C00486,Customer 0486,Small Business,Dresden,Saxony,2019-06-15
+C00487,Customer 0487,Corporate,Dortmund,North Rhine-Westphalia,2023-02-13
+C00488,Customer 0488,Consumer,Essen,North Rhine-Westphalia,2021-09-10
+C00489,Customer 0489,Corporate,Nuremberg,Bavaria,2022-09-20
+C00490,Customer 0490,Consumer,Cologne,North Rhine-Westphalia,2021-10-16
+C00491,Customer 0491,Small Business,Nuremberg,Bavaria,2020-06-25
+C00492,Customer 0492,Small Business,Hanover,Lower Saxony,2021-01-28
+C00493,Customer 0493,Small Business,Essen,North Rhine-Westphalia,2022-02-03
+C00494,Customer 0494,Consumer,Essen,North Rhine-Westphalia,2023-05-06
+C00495,Customer 0495,Corporate,Nuremberg,Bavaria,2019-03-22
+C00496,Customer 0496,Small Business,Berlin,Berlin,2019-05-13
+C00497,Customer 0497,Small Business,Hamburg,Hamburg,2021-03-07
+C00498,Customer 0498,Corporate,Mannheim,Baden-Wuerttemberg,2021-06-18
+C00499,Customer 0499,Small Business,Leipzig,Saxony,2019-05-18
+C00500,Customer 0500,Consumer,Hanover,Lower Saxony,2019-07-03
+C00501,Customer 0501,Small Business,Dusseldorf,North Rhine-Westphalia,2022-11-25
+C00502,Customer 0502,Small Business,Dortmund,North Rhine-Westphalia,2022-09-15
+C00503,Customer 0503,Small Business,Frankfurt,Hesse,2021-02-23
+C00504,Customer 0504,Small Business,Cologne,North Rhine-Westphalia,2023-03-12
+C00505,Customer 0505,Corporate,Hamburg,Hamburg,2021-09-10
+C00506,Customer 0506,Consumer,Bonn,North Rhine-Westphalia,2019-03-10
+C00507,Customer 0507,Small Business,Hanover,Lower Saxony,2020-06-29
+C00508,Customer 0508,Consumer,Frankfurt,Hesse,2023-12-03
+C00509,Customer 0509,Corporate,Essen,North Rhine-Westphalia,2019-02-22
+C00510,Customer 0510,Consumer,Dresden,Saxony,2023-01-13
+C00511,Customer 0511,Consumer,Dusseldorf,North Rhine-Westphalia,2019-07-24
+C00512,Customer 0512,Small Business,Hanover,Lower Saxony,2019-05-06
+C00513,Customer 0513,Consumer,Dortmund,North Rhine-Westphalia,2023-11-06
+C00514,Customer 0514,Corporate,Dortmund,North Rhine-Westphalia,2019-02-12
+C00515,Customer 0515,Small Business,Essen,North Rhine-Westphalia,2023-11-11
+C00516,Customer 0516,Consumer,Bremen,Bremen,2019-04-21
+C00517,Customer 0517,Consumer,Bonn,North Rhine-Westphalia,2021-01-30
+C00518,Customer 0518,Consumer,Frankfurt,Hesse,2023-08-14
+C00519,Customer 0519,Small Business,Nuremberg,Bavaria,2022-04-21
+C00520,Customer 0520,Consumer,Hanover,Lower Saxony,2021-04-27
+C00521,Customer 0521,Consumer,Nuremberg,Bavaria,2019-04-05
+C00522,Customer 0522,Small Business,Dortmund,North Rhine-Westphalia,2022-10-29
+C00523,Customer 0523,Corporate,Cologne,North Rhine-Westphalia,2023-03-24
+C00524,Customer 0524,Small Business,Hanover,Lower Saxony,2021-06-18
+C00525,Customer 0525,Small Business,Dortmund,North Rhine-Westphalia,2019-12-26
+C00526,Customer 0526,Small Business,Nuremberg,Bavaria,2021-06-18
+C00527,Customer 0527,Consumer,Hanover,Lower Saxony,2023-09-16
+C00528,Customer 0528,Corporate,Leipzig,Saxony,2019-10-08
+C00529,Customer 0529,Small Business,Berlin,Berlin,2022-05-03
+C00530,Customer 0530,Small Business,Bremen,Bremen,2022-05-03
+C00531,Customer 0531,Small Business,Leipzig,Saxony,2020-10-28
+C00532,Customer 0532,Small Business,Munich,Bavaria,2019-04-03
+C00533,Customer 0533,Small Business,Bonn,North Rhine-Westphalia,2020-11-02
+C00534,Customer 0534,Small Business,Essen,North Rhine-Westphalia,2019-03-02
+C00535,Customer 0535,Consumer,Dresden,Saxony,2020-09-25
+C00536,Customer 0536,Consumer,Frankfurt,Hesse,2021-12-10
+C00537,Customer 0537,Corporate,Hamburg,Hamburg,2022-11-27
+C00538,Customer 0538,Consumer,Mannheim,Baden-Wuerttemberg,2021-10-25
+C00539,Customer 0539,Consumer,Cologne,North Rhine-Westphalia,2023-01-29
+C00540,Customer 0540,Corporate,Frankfurt,Hesse,2020-08-26
+C00541,Customer 0541,Corporate,Bonn,North Rhine-Westphalia,2020-11-12
+C00542,Customer 0542,Small Business,Dresden,Saxony,2020-06-17
+C00543,Customer 0543,Corporate,Frankfurt,Hesse,2022-11-29
+C00544,Customer 0544,Corporate,Cologne,North Rhine-Westphalia,2021-04-17
+C00545,Customer 0545,Corporate,Dresden,Saxony,2023-03-17
+C00546,Customer 0546,Small Business,Hamburg,Hamburg,2020-10-06
+C00547,Customer 0547,Consumer,Hanover,Lower Saxony,2019-08-21
+C00548,Customer 0548,Corporate,Bonn,North Rhine-Westphalia,2020-06-07
+C00549,Customer 0549,Corporate,Leipzig,Saxony,2019-12-12
+C00550,Customer 0550,Small Business,Cologne,North Rhine-Westphalia,2021-12-05
+C00551,Customer 0551,Small Business,Hanover,Lower Saxony,2020-06-29
+C00552,Customer 0552,Consumer,Hanover,Lower Saxony,2022-01-06
+C00553,Customer 0553,Corporate,Nuremberg,Bavaria,2023-10-20
+C00554,Customer 0554,Consumer,Dusseldorf,North Rhine-Westphalia,2022-01-01
+C00555,Customer 0555,Consumer,Bonn,North Rhine-Westphalia,2021-03-04
+C00556,Customer 0556,Small Business,Dusseldorf,North Rhine-Westphalia,2019-09-06
+C00557,Customer 0557,Consumer,Berlin,Berlin,2019-02-16
+C00558,Customer 0558,Consumer,Bremen,Bremen,2022-02-18
+C00559,Customer 0559,Small Business,Frankfurt,Hesse,2019-08-02
+C00560,Customer 0560,Consumer,Dusseldorf,North Rhine-Westphalia,2019-08-27
+C00561,Customer 0561,Small Business,Dusseldorf,North Rhine-Westphalia,2021-12-15
+C00562,Customer 0562,Consumer,Dusseldorf,North Rhine-Westphalia,2019-12-16
+C00563,Customer 0563,Consumer,Bremen,Bremen,2019-04-17
+C00564,Customer 0564,Corporate,Berlin,Berlin,2021-04-10
+C00565,Customer 0565,Consumer,Frankfurt,Hesse,2019-02-17
+C00566,Customer 0566,Consumer,Dortmund,North Rhine-Westphalia,2023-05-16
+C00567,Customer 0567,Small Business,Cologne,North Rhine-Westphalia,2019-12-03
+C00568,Customer 0568,Consumer,Berlin,Berlin,2021-11-15
+C00569,Customer 0569,Corporate,Berlin,Berlin,2021-03-14
+C00570,Customer 0570,Small Business,Leipzig,Saxony,2022-07-04
+C00571,Customer 0571,Consumer,Bremen,Bremen,2019-01-08
+C00572,Customer 0572,Corporate,Stuttgart,Baden-Wuerttemberg,2020-09-16
+C00573,Customer 0573,Consumer,Hamburg,Hamburg,2022-06-30
+C00574,Customer 0574,Small Business,Dresden,Saxony,2023-09-12
+C00575,Customer 0575,Small Business,Cologne,North Rhine-Westphalia,2020-12-19
+C00576,Customer 0576,Corporate,Munich,Bavaria,2019-10-30
+C00577,Customer 0577,Corporate,Bonn,North Rhine-Westphalia,2020-09-30
+C00578,Customer 0578,Corporate,Cologne,North Rhine-Westphalia,2019-02-25
+C00579,Customer 0579,Small Business,Leipzig,Saxony,2020-12-26
+C00580,Customer 0580,Small Business,Hamburg,Hamburg,2020-06-09
+C00581,Customer 0581,Corporate,Essen,North Rhine-Westphalia,2020-04-18
+C00582,Customer 0582,Consumer,Berlin,Berlin,2019-01-28
+C00583,Customer 0583,Corporate,Mannheim,Baden-Wuerttemberg,2019-03-19
+C00584,Customer 0584,Small Business,Dresden,Saxony,2022-05-24
+C00585,Customer 0585,Corporate,Cologne,North Rhine-Westphalia,2022-11-10
+C00586,Customer 0586,Consumer,Bonn,North Rhine-Westphalia,2019-12-31
+C00587,Customer 0587,Corporate,Munich,Bavaria,2020-10-27
+C00588,Customer 0588,Consumer,Frankfurt,Hesse,2020-06-09
+C00589,Customer 0589,Corporate,Frankfurt,Hesse,2020-11-29
+C00590,Customer 0590,Corporate,Bremen,Bremen,2022-08-28
+C00591,Customer 0591,Corporate,Essen,North Rhine-Westphalia,2021-06-01
+C00592,Customer 0592,Consumer,Dresden,Saxony,2021-10-27
+C00593,Customer 0593,Small Business,Cologne,North Rhine-Westphalia,2021-10-23
+C00594,Customer 0594,Corporate,Dusseldorf,North Rhine-Westphalia,2023-07-05
+C00595,Customer 0595,Consumer,Bonn,North Rhine-Westphalia,2021-07-07
+C00596,Customer 0596,Corporate,Dresden,Saxony,2021-01-19
+C00597,Customer 0597,Corporate,Bonn,North Rhine-Westphalia,2019-12-29
+C00598,Customer 0598,Small Business,Dresden,Saxony,2023-11-10
+C00599,Customer 0599,Corporate,Cologne,North Rhine-Westphalia,2023-03-12
+C00600,Customer 0600,Corporate,Dresden,Saxony,2022-07-21
+C00601,Customer 0601,Corporate,Dortmund,North Rhine-Westphalia,2023-03-10
+C00602,Customer 0602,Small Business,Frankfurt,Hesse,2021-03-16
+C00603,Customer 0603,Consumer,Mannheim,Baden-Wuerttemberg,2021-01-08
+C00604,Customer 0604,Consumer,Munich,Bavaria,2021-11-04
+C00605,Customer 0605,Corporate,Munich,Bavaria,2022-04-30
+C00606,Customer 0606,Small Business,Cologne,North Rhine-Westphalia,2023-07-13
+C00607,Customer 0607,Consumer,Hanover,Lower Saxony,2020-04-29
+C00608,Customer 0608,Small Business,Hamburg,Hamburg,2019-01-28
+C00609,Customer 0609,Small Business,Bremen,Bremen,2020-12-14
+C00610,Customer 0610,Corporate,Cologne,North Rhine-Westphalia,2021-11-28
+C00611,Customer 0611,Small Business,Hanover,Lower Saxony,2022-07-20
+C00612,Customer 0612,Small Business,Dresden,Saxony,2022-06-08
+C00613,Customer 0613,Corporate,Hamburg,Hamburg,2019-03-27
+C00614,Customer 0614,Corporate,Essen,North Rhine-Westphalia,2023-02-06
+C00615,Customer 0615,Small Business,Cologne,North Rhine-Westphalia,2019-05-06
+C00616,Customer 0616,Consumer,Dusseldorf,North Rhine-Westphalia,2021-03-22
+C00617,Customer 0617,Consumer,Mannheim,Baden-Wuerttemberg,2020-06-20
+C00618,Customer 0618,Corporate,Cologne,North Rhine-Westphalia,2019-05-25
+C00619,Customer 0619,Consumer,Hanover,Lower Saxony,2023-03-29
+C00620,Customer 0620,Small Business,Dortmund,North Rhine-Westphalia,2022-05-20
+C00621,Customer 0621,Corporate,Leipzig,Saxony,2019-01-25
+C00622,Customer 0622,Small Business,Berlin,Berlin,2023-05-23
+C00623,Customer 0623,Consumer,Dortmund,North Rhine-Westphalia,2022-11-18
+C00624,Customer 0624,Corporate,Stuttgart,Baden-Wuerttemberg,2019-03-08
+C00625,Customer 0625,Corporate,Essen,North Rhine-Westphalia,2019-08-21
+C00626,Customer 0626,Consumer,Hanover,Lower Saxony,2019-04-19
+C00627,Customer 0627,Consumer,Stuttgart,Baden-Wuerttemberg,2022-03-15
+C00628,Customer 0628,Consumer,Nuremberg,Bavaria,2019-04-21
+C00629,Customer 0629,Small Business,Frankfurt,Hesse,2019-08-16
+C00630,Customer 0630,Consumer,Berlin,Berlin,2019-04-21
+C00631,Customer 0631,Corporate,Dusseldorf,North Rhine-Westphalia,2023-02-02
+C00632,Customer 0632,Corporate,Dresden,Saxony,2019-02-03
+C00633,Customer 0633,Consumer,Bremen,Bremen,2020-09-14
+C00634,Customer 0634,Corporate,Hanover,Lower Saxony,2023-12-05
+C00635,Customer 0635,Small Business,Bremen,Bremen,2022-10-24
+C00636,Customer 0636,Consumer,Munich,Bavaria,2021-01-17
+C00637,Customer 0637,Consumer,Frankfurt,Hesse,2020-08-17
+C00638,Customer 0638,Small Business,Hamburg,Hamburg,2023-04-27
+C00639,Customer 0639,Corporate,Munich,Bavaria,2020-02-29
+C00640,Customer 0640,Small Business,Bonn,North Rhine-Westphalia,2020-09-04
+C00641,Customer 0641,Corporate,Dresden,Saxony,2023-03-22
+C00642,Customer 0642,Corporate,Bonn,North Rhine-Westphalia,2020-11-22
+C00643,Customer 0643,Consumer,Dortmund,North Rhine-Westphalia,2022-07-29
+C00644,Customer 0644,Corporate,Cologne,North Rhine-Westphalia,2022-09-05
+C00645,Customer 0645,Consumer,Dresden,Saxony,2023-10-28
+C00646,Customer 0646,Small Business,Essen,North Rhine-Westphalia,2023-01-06
+C00647,Customer 0647,Small Business,Mannheim,Baden-Wuerttemberg,2019-11-11
+C00648,Customer 0648,Consumer,Essen,North Rhine-Westphalia,2021-05-26
+C00649,Customer 0649,Corporate,Leipzig,Saxony,2023-10-31
+C00650,Customer 0650,Consumer,Hamburg,Hamburg,2022-11-01
+C00651,Customer 0651,Corporate,Dusseldorf,North Rhine-Westphalia,2022-08-05
+C00652,Customer 0652,Consumer,Dusseldorf,North Rhine-Westphalia,2022-12-31
+C00653,Customer 0653,Corporate,Dortmund,North Rhine-Westphalia,2020-10-23
+C00654,Customer 0654,Consumer,Bremen,Bremen,2019-10-04
+C00655,Customer 0655,Corporate,Berlin,Berlin,2023-09-30
+C00656,Customer 0656,Consumer,Dresden,Saxony,2023-05-25
+C00657,Customer 0657,Corporate,Frankfurt,Hesse,2023-03-07
+C00658,Customer 0658,Small Business,Leipzig,Saxony,2020-09-15
+C00659,Customer 0659,Consumer,Hanover,Lower Saxony,2020-05-30
+C00660,Customer 0660,Small Business,Nuremberg,Bavaria,2022-10-05
+C00661,Customer 0661,Corporate,Hamburg,Hamburg,2021-04-22
+C00662,Customer 0662,Corporate,Berlin,Berlin,2023-01-09
+C00663,Customer 0663,Corporate,Munich,Bavaria,2019-12-16
+C00664,Customer 0664,Small Business,Dresden,Saxony,2023-06-19
+C00665,Customer 0665,Small Business,Nuremberg,Bavaria,2023-08-15
+C00666,Customer 0666,Corporate,Dresden,Saxony,2021-04-02
+C00667,Customer 0667,Corporate,Cologne,North Rhine-Westphalia,2022-03-06
+C00668,Customer 0668,Corporate,Berlin,Berlin,2021-01-28
+C00669,Customer 0669,Small Business,Stuttgart,Baden-Wuerttemberg,2021-06-17
+C00670,Customer 0670,Small Business,Bonn,North Rhine-Westphalia,2019-08-31
+C00671,Customer 0671,Consumer,Hanover,Lower Saxony,2020-06-26
+C00672,Customer 0672,Consumer,Dresden,Saxony,2021-11-29
+C00673,Customer 0673,Corporate,Leipzig,Saxony,2019-08-17
+C00674,Customer 0674,Small Business,Nuremberg,Bavaria,2020-07-01
+C00675,Customer 0675,Corporate,Munich,Bavaria,2021-07-08
+C00676,Customer 0676,Small Business,Essen,North Rhine-Westphalia,2022-05-31
+C00677,Customer 0677,Consumer,Bremen,Bremen,2019-01-06
+C00678,Customer 0678,Consumer,Bremen,Bremen,2022-09-07
+C00679,Customer 0679,Small Business,Munich,Bavaria,2020-04-12
+C00680,Customer 0680,Small Business,Cologne,North Rhine-Westphalia,2023-10-22
+C00681,Customer 0681,Corporate,Dusseldorf,North Rhine-Westphalia,2019-03-16
+C00682,Customer 0682,Small Business,Hanover,Lower Saxony,2019-01-04
+C00683,Customer 0683,Consumer,Frankfurt,Hesse,2020-10-07
+C00684,Customer 0684,Consumer,Cologne,North Rhine-Westphalia,2019-04-28
+C00685,Customer 0685,Consumer,Dortmund,North Rhine-Westphalia,2021-05-30
+C00686,Customer 0686,Small Business,Stuttgart,Baden-Wuerttemberg,2023-06-18
+C00687,Customer 0687,Small Business,Frankfurt,Hesse,2020-05-18
+C00688,Customer 0688,Consumer,Munich,Bavaria,2021-08-04
+C00689,Customer 0689,Corporate,Mannheim,Baden-Wuerttemberg,2020-07-27
+C00690,Customer 0690,Small Business,Bonn,North Rhine-Westphalia,2023-01-04
+C00691,Customer 0691,Small Business,Bremen,Bremen,2019-07-13
+C00692,Customer 0692,Consumer,Bremen,Bremen,2021-04-26
+C00693,Customer 0693,Consumer,Bonn,North Rhine-Westphalia,2020-12-15
+C00694,Customer 0694,Corporate,Mannheim,Baden-Wuerttemberg,2022-11-16
+C00695,Customer 0695,Corporate,Essen,North Rhine-Westphalia,2021-11-15
+C00696,Customer 0696,Corporate,Hamburg,Hamburg,2022-12-29
+C00697,Customer 0697,Corporate,Munich,Bavaria,2019-06-22
+C00698,Customer 0698,Corporate,Bonn,North Rhine-Westphalia,2022-08-16
+C00699,Customer 0699,Consumer,Hamburg,Hamburg,2023-07-27
+C00700,Customer 0700,Corporate,Hanover,Lower Saxony,2019-11-22
+C00701,Customer 0701,Small Business,Munich,Bavaria,2022-12-04
+C00702,Customer 0702,Small Business,Munich,Bavaria,2022-02-15
+C00703,Customer 0703,Corporate,Nuremberg,Bavaria,2021-04-15
+C00704,Customer 0704,Corporate,Hamburg,Hamburg,2020-12-24
+C00705,Customer 0705,Corporate,Dusseldorf,North Rhine-Westphalia,2019-08-13
+C00706,Customer 0706,Small Business,Mannheim,Baden-Wuerttemberg,2020-06-15
+C00707,Customer 0707,Consumer,Frankfurt,Hesse,2019-04-23
+C00708,Customer 0708,Consumer,Bonn,North Rhine-Westphalia,2019-05-20
+C00709,Customer 0709,Small Business,Bremen,Bremen,2020-07-12
+C00710,Customer 0710,Small Business,Munich,Bavaria,2019-01-01
+C00711,Customer 0711,Consumer,Stuttgart,Baden-Wuerttemberg,2019-03-31
+C00712,Customer 0712,Small Business,Leipzig,Saxony,2020-10-15
+C00713,Customer 0713,Corporate,Bonn,North Rhine-Westphalia,2019-11-16
+C00714,Customer 0714,Corporate,Stuttgart,Baden-Wuerttemberg,2023-04-23
+C00715,Customer 0715,Corporate,Hanover,Lower Saxony,2019-05-19
+C00716,Customer 0716,Corporate,Nuremberg,Bavaria,2023-03-15
+C00717,Customer 0717,Small Business,Bremen,Bremen,2021-04-24
+C00718,Customer 0718,Small Business,Hamburg,Hamburg,2019-09-16
+C00719,Customer 0719,Consumer,Bremen,Bremen,2023-08-24
+C00720,Customer 0720,Consumer,Bremen,Bremen,2021-06-20
+C00721,Customer 0721,Corporate,Nuremberg,Bavaria,2020-11-20
+C00722,Customer 0722,Small Business,Dortmund,North Rhine-Westphalia,2019-01-10
+C00723,Customer 0723,Corporate,Frankfurt,Hesse,2019-09-18
+C00724,Customer 0724,Small Business,Munich,Bavaria,2023-08-01
+C00725,Customer 0725,Corporate,Frankfurt,Hesse,2019-06-21
+C00726,Customer 0726,Small Business,Essen,North Rhine-Westphalia,2021-06-16
+C00727,Customer 0727,Consumer,Nuremberg,Bavaria,2019-01-13
+C00728,Customer 0728,Corporate,Munich,Bavaria,2022-04-06
+C00729,Customer 0729,Small Business,Nuremberg,Bavaria,2023-07-24
+C00730,Customer 0730,Consumer,Bremen,Bremen,2023-06-08
+C00731,Customer 0731,Small Business,Munich,Bavaria,2019-11-17
+C00732,Customer 0732,Small Business,Dresden,Saxony,2022-09-04
+C00733,Customer 0733,Consumer,Hanover,Lower Saxony,2023-06-25
+C00734,Customer 0734,Corporate,Hanover,Lower Saxony,2019-11-25
+C00735,Customer 0735,Consumer,Stuttgart,Baden-Wuerttemberg,2021-02-23
+C00736,Customer 0736,Corporate,Bremen,Bremen,2021-02-15
+C00737,Customer 0737,Consumer,Dusseldorf,North Rhine-Westphalia,2021-06-29
+C00738,Customer 0738,Consumer,Frankfurt,Hesse,2023-04-23
+C00739,Customer 0739,Corporate,Munich,Bavaria,2022-12-13
+C00740,Customer 0740,Small Business,Cologne,North Rhine-Westphalia,2023-06-18
+C00741,Customer 0741,Small Business,Hamburg,Hamburg,2022-01-23
+C00742,Customer 0742,Small Business,Bremen,Bremen,2023-05-24
+C00743,Customer 0743,Small Business,Frankfurt,Hesse,2019-11-14
+C00744,Customer 0744,Consumer,Nuremberg,Bavaria,2019-08-24
+C00745,Customer 0745,Consumer,Stuttgart,Baden-Wuerttemberg,2019-11-30
+C00746,Customer 0746,Small Business,Stuttgart,Baden-Wuerttemberg,2020-01-11
+C00747,Customer 0747,Consumer,Bonn,North Rhine-Westphalia,2023-01-22
+C00748,Customer 0748,Corporate,Dresden,Saxony,2022-03-06
+C00749,Customer 0749,Corporate,Leipzig,Saxony,2020-08-10
+C00750,Customer 0750,Small Business,Essen,North Rhine-Westphalia,2023-04-20
+C00751,Customer 0751,Consumer,Bonn,North Rhine-Westphalia,2020-05-27
+C00752,Customer 0752,Corporate,Leipzig,Saxony,2022-08-12
+C00753,Customer 0753,Consumer,Mannheim,Baden-Wuerttemberg,2022-09-05
+C00754,Customer 0754,Small Business,Hanover,Lower Saxony,2021-07-06
+C00755,Customer 0755,Corporate,Bonn,North Rhine-Westphalia,2023-05-15
+C00756,Customer 0756,Corporate,Essen,North Rhine-Westphalia,2022-10-04
+C00757,Customer 0757,Consumer,Dresden,Saxony,2021-05-22
+C00758,Customer 0758,Small Business,Dusseldorf,North Rhine-Westphalia,2022-06-06
+C00759,Customer 0759,Corporate,Frankfurt,Hesse,2019-09-27
+C00760,Customer 0760,Small Business,Hamburg,Hamburg,2021-03-08
+C00761,Customer 0761,Corporate,Mannheim,Baden-Wuerttemberg,2022-08-07
+C00762,Customer 0762,Small Business,Cologne,North Rhine-Westphalia,2020-12-25
+C00763,Customer 0763,Corporate,Cologne,North Rhine-Westphalia,2022-04-03
+C00764,Customer 0764,Consumer,Munich,Bavaria,2019-01-05
+C00765,Customer 0765,Corporate,Dortmund,North Rhine-Westphalia,2021-04-30
+C00766,Customer 0766,Corporate,Frankfurt,Hesse,2022-11-03
+C00767,Customer 0767,Consumer,Munich,Bavaria,2019-03-19
+C00768,Customer 0768,Corporate,Bonn,North Rhine-Westphalia,2022-12-04
+C00769,Customer 0769,Corporate,Berlin,Berlin,2020-07-27
+C00770,Customer 0770,Corporate,Hamburg,Hamburg,2019-05-12
+C00771,Customer 0771,Consumer,Hanover,Lower Saxony,2020-08-23
+C00772,Customer 0772,Consumer,Nuremberg,Bavaria,2023-11-08
+C00773,Customer 0773,Consumer,Hanover,Lower Saxony,2021-12-01
+C00774,Customer 0774,Corporate,Berlin,Berlin,2019-03-30
+C00775,Customer 0775,Small Business,Cologne,North Rhine-Westphalia,2020-02-06
+C00776,Customer 0776,Consumer,Bremen,Bremen,2019-10-23
+C00777,Customer 0777,Consumer,Frankfurt,Hesse,2022-08-11
+C00778,Customer 0778,Corporate,Essen,North Rhine-Westphalia,2020-09-07
+C00779,Customer 0779,Small Business,Frankfurt,Hesse,2023-03-30
+C00780,Customer 0780,Corporate,Mannheim,Baden-Wuerttemberg,2021-03-10
+C00781,Customer 0781,Consumer,Berlin,Berlin,2023-09-11
+C00782,Customer 0782,Corporate,Berlin,Berlin,2023-07-19
+C00783,Customer 0783,Consumer,Dusseldorf,North Rhine-Westphalia,2020-02-26
+C00784,Customer 0784,Consumer,Dresden,Saxony,2021-11-12
+C00785,Customer 0785,Consumer,Essen,North Rhine-Westphalia,2020-07-28
+C00786,Customer 0786,Consumer,Essen,North Rhine-Westphalia,2019-05-23
+C00787,Customer 0787,Consumer,Hamburg,Hamburg,2021-09-19
+C00788,Customer 0788,Small Business,Dresden,Saxony,2020-10-26
+C00789,Customer 0789,Consumer,Bonn,North Rhine-Westphalia,2019-05-25
+C00790,Customer 0790,Corporate,Cologne,North Rhine-Westphalia,2022-06-02
+C00791,Customer 0791,Small Business,Berlin,Berlin,2021-10-03
+C00792,Customer 0792,Small Business,Leipzig,Saxony,2020-05-17
+C00793,Customer 0793,Corporate,Frankfurt,Hesse,2021-03-31
+C00794,Customer 0794,Consumer,Dresden,Saxony,2023-06-28
+C00795,Customer 0795,Consumer,Hanover,Lower Saxony,2019-04-14
+C00796,Customer 0796,Consumer,Dresden,Saxony,2021-11-28
+C00797,Customer 0797,Small Business,Munich,Bavaria,2019-07-17
+C00798,Customer 0798,Consumer,Hanover,Lower Saxony,2023-07-28
+C00799,Customer 0799,Corporate,Berlin,Berlin,2020-08-01
+C00800,Customer 0800,Consumer,Mannheim,Baden-Wuerttemberg,2020-01-26
+C00801,Customer 0801,Corporate,Nuremberg,Bavaria,2022-04-17
+C00802,Customer 0802,Small Business,Dortmund,North Rhine-Westphalia,2020-07-07
+C00803,Customer 0803,Corporate,Berlin,Berlin,2023-01-11
+C00804,Customer 0804,Corporate,Munich,Bavaria,2023-03-04
+C00805,Customer 0805,Small Business,Leipzig,Saxony,2021-11-04
+C00806,Customer 0806,Small Business,Cologne,North Rhine-Westphalia,2023-07-05
+C00807,Customer 0807,Consumer,Bremen,Bremen,2023-08-20
+C00808,Customer 0808,Corporate,Hamburg,Hamburg,2022-08-05
+C00809,Customer 0809,Small Business,Bremen,Bremen,2020-04-22
+C00810,Customer 0810,Small Business,Stuttgart,Baden-Wuerttemberg,2022-06-08
+C00811,Customer 0811,Small Business,Bonn,North Rhine-Westphalia,2021-07-11
+C00812,Customer 0812,Small Business,Mannheim,Baden-Wuerttemberg,2020-02-24
+C00813,Customer 0813,Consumer,Stuttgart,Baden-Wuerttemberg,2019-06-06
+C00814,Customer 0814,Small Business,Munich,Bavaria,2020-07-03
+C00815,Customer 0815,Consumer,Bonn,North Rhine-Westphalia,2023-01-04
+C00816,Customer 0816,Consumer,Essen,North Rhine-Westphalia,2022-01-25
+C00817,Customer 0817,Consumer,Hamburg,Hamburg,2021-10-17
+C00818,Customer 0818,Corporate,Hamburg,Hamburg,2021-09-23
+C00819,Customer 0819,Small Business,Essen,North Rhine-Westphalia,2022-12-05
+C00820,Customer 0820,Small Business,Nuremberg,Bavaria,2021-08-08
+C00821,Customer 0821,Corporate,Mannheim,Baden-Wuerttemberg,2019-10-16
+C00822,Customer 0822,Small Business,Hamburg,Hamburg,2022-07-01
+C00823,Customer 0823,Corporate,Dusseldorf,North Rhine-Westphalia,2019-07-15
+C00824,Customer 0824,Consumer,Hanover,Lower Saxony,2020-08-20
+C00825,Customer 0825,Corporate,Bremen,Bremen,2023-03-26
+C00826,Customer 0826,Corporate,Cologne,North Rhine-Westphalia,2020-05-31
+C00827,Customer 0827,Corporate,Dresden,Saxony,2023-07-17
+C00828,Customer 0828,Corporate,Bonn,North Rhine-Westphalia,2021-05-14
+C00829,Customer 0829,Consumer,Bremen,Bremen,2022-02-15
+C00830,Customer 0830,Small Business,Mannheim,Baden-Wuerttemberg,2021-03-16
+C00831,Customer 0831,Corporate,Mannheim,Baden-Wuerttemberg,2022-03-28
+C00832,Customer 0832,Consumer,Dortmund,North Rhine-Westphalia,2021-03-25
+C00833,Customer 0833,Consumer,Dresden,Saxony,2019-08-16
+C00834,Customer 0834,Small Business,Dresden,Saxony,2019-08-04
+C00835,Customer 0835,Small Business,Stuttgart,Baden-Wuerttemberg,2021-08-05
+C00836,Customer 0836,Corporate,Essen,North Rhine-Westphalia,2023-09-16
+C00837,Customer 0837,Consumer,Cologne,North Rhine-Westphalia,2019-01-15
+C00838,Customer 0838,Small Business,Bremen,Bremen,2022-03-26
+C00839,Customer 0839,Corporate,Essen,North Rhine-Westphalia,2023-07-30
+C00840,Customer 0840,Small Business,Bonn,North Rhine-Westphalia,2022-07-08
+C00841,Customer 0841,Consumer,Dresden,Saxony,2022-03-26
+C00842,Customer 0842,Corporate,Bonn,North Rhine-Westphalia,2019-02-16
+C00843,Customer 0843,Consumer,Bonn,North Rhine-Westphalia,2019-11-20
+C00844,Customer 0844,Small Business,Hanover,Lower Saxony,2021-04-23
+C00845,Customer 0845,Corporate,Dresden,Saxony,2023-09-05
+C00846,Customer 0846,Consumer,Hamburg,Hamburg,2019-05-10
+C00847,Customer 0847,Corporate,Nuremberg,Bavaria,2022-12-05
+C00848,Customer 0848,Consumer,Stuttgart,Baden-Wuerttemberg,2019-04-05
+C00849,Customer 0849,Small Business,Frankfurt,Hesse,2020-09-18
+C00850,Customer 0850,Consumer,Bonn,North Rhine-Westphalia,2021-01-24
+C00851,Customer 0851,Consumer,Frankfurt,Hesse,2022-08-08
+C00852,Customer 0852,Small Business,Leipzig,Saxony,2021-03-04
+C00853,Customer 0853,Corporate,Hanover,Lower Saxony,2022-07-30
+C00854,Customer 0854,Small Business,Nuremberg,Bavaria,2019-03-10
+C00855,Customer 0855,Small Business,Hamburg,Hamburg,2023-08-11
+C00856,Customer 0856,Small Business,Frankfurt,Hesse,2019-01-11
+C00857,Customer 0857,Corporate,Bonn,North Rhine-Westphalia,2022-07-01
+C00858,Customer 0858,Corporate,Hanover,Lower Saxony,2021-05-21
+C00859,Customer 0859,Small Business,Munich,Bavaria,2020-07-03
+C00860,Customer 0860,Small Business,Frankfurt,Hesse,2022-03-03
+C00861,Customer 0861,Corporate,Hanover,Lower Saxony,2020-12-12
+C00862,Customer 0862,Small Business,Bremen,Bremen,2019-01-23
+C00863,Customer 0863,Consumer,Dortmund,North Rhine-Westphalia,2021-03-25
+C00864,Customer 0864,Consumer,Cologne,North Rhine-Westphalia,2019-12-12
+C00865,Customer 0865,Corporate,Stuttgart,Baden-Wuerttemberg,2019-10-29
+C00866,Customer 0866,Small Business,Nuremberg,Bavaria,2019-12-29
+C00867,Customer 0867,Corporate,Cologne,North Rhine-Westphalia,2020-01-31
+C00868,Customer 0868,Small Business,Dortmund,North Rhine-Westphalia,2019-08-06
+C00869,Customer 0869,Consumer,Bonn,North Rhine-Westphalia,2019-05-21
+C00870,Customer 0870,Small Business,Essen,North Rhine-Westphalia,2023-06-28
+C00871,Customer 0871,Consumer,Mannheim,Baden-Wuerttemberg,2021-08-15
+C00872,Customer 0872,Consumer,Cologne,North Rhine-Westphalia,2022-05-18
+C00873,Customer 0873,Corporate,Munich,Bavaria,2021-09-11
+C00874,Customer 0874,Small Business,Stuttgart,Baden-Wuerttemberg,2021-09-19
+C00875,Customer 0875,Consumer,Bonn,North Rhine-Westphalia,2023-07-05
+C00876,Customer 0876,Small Business,Bremen,Bremen,2023-06-28
+C00877,Customer 0877,Small Business,Hanover,Lower Saxony,2021-04-07
+C00878,Customer 0878,Small Business,Munich,Bavaria,2020-11-13
+C00879,Customer 0879,Corporate,Essen,North Rhine-Westphalia,2023-01-23
+C00880,Customer 0880,Small Business,Stuttgart,Baden-Wuerttemberg,2021-09-30
+C00881,Customer 0881,Corporate,Stuttgart,Baden-Wuerttemberg,2019-12-22
+C00882,Customer 0882,Consumer,Leipzig,Saxony,2021-10-04
+C00883,Customer 0883,Consumer,Dusseldorf,North Rhine-Westphalia,2022-09-09
+C00884,Customer 0884,Corporate,Leipzig,Saxony,2022-03-02
+C00885,Customer 0885,Corporate,Berlin,Berlin,2021-06-06
+C00886,Customer 0886,Corporate,Hanover,Lower Saxony,2019-05-07
+C00887,Customer 0887,Small Business,Frankfurt,Hesse,2022-02-03
+C00888,Customer 0888,Consumer,Munich,Bavaria,2021-10-05
+C00889,Customer 0889,Corporate,Essen,North Rhine-Westphalia,2020-08-26
+C00890,Customer 0890,Small Business,Mannheim,Baden-Wuerttemberg,2022-11-02
+C00891,Customer 0891,Corporate,Dresden,Saxony,2021-10-10
+C00892,Customer 0892,Consumer,Munich,Bavaria,2019-02-20
+C00893,Customer 0893,Small Business,Bremen,Bremen,2021-11-18
+C00894,Customer 0894,Corporate,Munich,Bavaria,2023-01-25
+C00895,Customer 0895,Small Business,Bonn,North Rhine-Westphalia,2022-08-12
+C00896,Customer 0896,Consumer,Hanover,Lower Saxony,2022-08-13
+C00897,Customer 0897,Consumer,Stuttgart,Baden-Wuerttemberg,2023-10-16
+C00898,Customer 0898,Small Business,Dresden,Saxony,2021-02-17
+C00899,Customer 0899,Consumer,Hamburg,Hamburg,2022-12-01
+C00900,Customer 0900,Corporate,Frankfurt,Hesse,2023-11-28
+C00901,Customer 0901,Consumer,Stuttgart,Baden-Wuerttemberg,2021-03-24
+C00902,Customer 0902,Small Business,Bremen,Bremen,2023-06-25
+C00903,Customer 0903,Corporate,Leipzig,Saxony,2022-11-29
+C00904,Customer 0904,Consumer,Essen,North Rhine-Westphalia,2022-10-01
+C00905,Customer 0905,Consumer,Dortmund,North Rhine-Westphalia,2023-07-04
+C00906,Customer 0906,Consumer,Dortmund,North Rhine-Westphalia,2020-02-24
+C00907,Customer 0907,Small Business,Essen,North Rhine-Westphalia,2022-04-20
+C00908,Customer 0908,Small Business,Munich,Bavaria,2021-09-09
+C00909,Customer 0909,Small Business,Stuttgart,Baden-Wuerttemberg,2021-04-04
+C00910,Customer 0910,Consumer,Frankfurt,Hesse,2021-10-21
+C00911,Customer 0911,Small Business,Bremen,Bremen,2020-07-20
+C00912,Customer 0912,Consumer,Hamburg,Hamburg,2020-01-06
+C00913,Customer 0913,Consumer,Munich,Bavaria,2021-07-24
+C00914,Customer 0914,Small Business,Dortmund,North Rhine-Westphalia,2020-10-22
+C00915,Customer 0915,Small Business,Dusseldorf,North Rhine-Westphalia,2022-12-25
+C00916,Customer 0916,Small Business,Dresden,Saxony,2021-08-26
+C00917,Customer 0917,Corporate,Berlin,Berlin,2022-08-25
+C00918,Customer 0918,Small Business,Essen,North Rhine-Westphalia,2022-03-06
+C00919,Customer 0919,Corporate,Essen,North Rhine-Westphalia,2019-07-21
+C00920,Customer 0920,Small Business,Leipzig,Saxony,2022-12-30
+C00921,Customer 0921,Corporate,Nuremberg,Bavaria,2019-11-09
+C00922,Customer 0922,Consumer,Bonn,North Rhine-Westphalia,2019-04-27
+C00923,Customer 0923,Consumer,Hamburg,Hamburg,2023-08-17
+C00924,Customer 0924,Corporate,Bonn,North Rhine-Westphalia,2021-07-25
+C00925,Customer 0925,Corporate,Mannheim,Baden-Wuerttemberg,2020-07-28
+C00926,Customer 0926,Corporate,Dusseldorf,North Rhine-Westphalia,2019-09-01
+C00927,Customer 0927,Corporate,Frankfurt,Hesse,2020-06-20
+C00928,Customer 0928,Small Business,Bremen,Bremen,2023-06-14
+C00929,Customer 0929,Corporate,Hanover,Lower Saxony,2019-03-16
+C00930,Customer 0930,Corporate,Frankfurt,Hesse,2020-01-21
+C00931,Customer 0931,Corporate,Cologne,North Rhine-Westphalia,2022-05-18
+C00932,Customer 0932,Corporate,Leipzig,Saxony,2020-04-19
+C00933,Customer 0933,Corporate,Cologne,North Rhine-Westphalia,2020-02-22
+C00934,Customer 0934,Consumer,Bonn,North Rhine-Westphalia,2019-12-13
+C00935,Customer 0935,Consumer,Frankfurt,Hesse,2023-04-02
+C00936,Customer 0936,Corporate,Hamburg,Hamburg,2020-10-01
+C00937,Customer 0937,Small Business,Nuremberg,Bavaria,2021-07-27
+C00938,Customer 0938,Consumer,Dresden,Saxony,2021-08-12
+C00939,Customer 0939,Corporate,Stuttgart,Baden-Wuerttemberg,2021-05-25
+C00940,Customer 0940,Consumer,Bremen,Bremen,2021-02-01
+C00941,Customer 0941,Corporate,Stuttgart,Baden-Wuerttemberg,2022-04-17
+C00942,Customer 0942,Corporate,Bonn,North Rhine-Westphalia,2022-04-20
+C00943,Customer 0943,Corporate,Essen,North Rhine-Westphalia,2020-10-25
+C00944,Customer 0944,Consumer,Berlin,Berlin,2019-01-25
+C00945,Customer 0945,Small Business,Nuremberg,Bavaria,2022-04-18
+C00946,Customer 0946,Consumer,Bonn,North Rhine-Westphalia,2020-12-10
+C00947,Customer 0947,Small Business,Dusseldorf,North Rhine-Westphalia,2023-03-05
+C00948,Customer 0948,Consumer,Hanover,Lower Saxony,2022-03-30
+C00949,Customer 0949,Corporate,Hamburg,Hamburg,2019-06-26
+C00950,Customer 0950,Small Business,Mannheim,Baden-Wuerttemberg,2019-10-12
+C00951,Customer 0951,Corporate,Mannheim,Baden-Wuerttemberg,2019-03-04
+C00952,Customer 0952,Consumer,Berlin,Berlin,2021-09-29
+C00953,Customer 0953,Consumer,Dresden,Saxony,2020-10-23
+C00954,Customer 0954,Small Business,Dortmund,North Rhine-Westphalia,2020-10-27
+C00955,Customer 0955,Corporate,Hanover,Lower Saxony,2019-06-05
+C00956,Customer 0956,Consumer,Hanover,Lower Saxony,2023-02-01
+C00957,Customer 0957,Consumer,Nuremberg,Bavaria,2021-12-08
+C00958,Customer 0958,Corporate,Dusseldorf,North Rhine-Westphalia,2021-08-24
+C00959,Customer 0959,Consumer,Essen,North Rhine-Westphalia,2021-04-28
+C00960,Customer 0960,Small Business,Nuremberg,Bavaria,2022-01-12
+C00961,Customer 0961,Small Business,Bonn,North Rhine-Westphalia,2022-10-16
+C00962,Customer 0962,Small Business,Dortmund,North Rhine-Westphalia,2020-11-19
+C00963,Customer 0963,Consumer,Cologne,North Rhine-Westphalia,2019-05-28
+C00964,Customer 0964,Corporate,Cologne,North Rhine-Westphalia,2023-07-12
+C00965,Customer 0965,Corporate,Hanover,Lower Saxony,2019-12-08
+C00966,Customer 0966,Consumer,Hanover,Lower Saxony,2020-04-20
+C00967,Customer 0967,Small Business,Dusseldorf,North Rhine-Westphalia,2021-12-22
+C00968,Customer 0968,Small Business,Nuremberg,Bavaria,2023-09-21
+C00969,Customer 0969,Consumer,Hamburg,Hamburg,2022-10-15
+C00970,Customer 0970,Consumer,Hamburg,Hamburg,2020-07-14
+C00971,Customer 0971,Corporate,Bremen,Bremen,2019-11-23
+C00972,Customer 0972,Consumer,Bonn,North Rhine-Westphalia,2023-11-28
+C00973,Customer 0973,Corporate,Frankfurt,Hesse,2023-10-26
+C00974,Customer 0974,Consumer,Bremen,Bremen,2022-03-10
+C00975,Customer 0975,Small Business,Nuremberg,Bavaria,2021-09-16
+C00976,Customer 0976,Small Business,Essen,North Rhine-Westphalia,2019-08-03
+C00977,Customer 0977,Small Business,Bremen,Bremen,2020-03-10
+C00978,Customer 0978,Small Business,Mannheim,Baden-Wuerttemberg,2021-08-09
+C00979,Customer 0979,Corporate,Essen,North Rhine-Westphalia,2020-12-23
+C00980,Customer 0980,Corporate,Berlin,Berlin,2022-09-03
+C00981,Customer 0981,Small Business,Bremen,Bremen,2019-02-01
+C00982,Customer 0982,Corporate,Cologne,North Rhine-Westphalia,2020-10-31
+C00983,Customer 0983,Small Business,Essen,North Rhine-Westphalia,2019-10-12
+C00984,Customer 0984,Small Business,Berlin,Berlin,2022-08-21
+C00985,Customer 0985,Corporate,Mannheim,Baden-Wuerttemberg,2020-03-04
+C00986,Customer 0986,Small Business,Leipzig,Saxony,2023-02-09
+C00987,Customer 0987,Small Business,Hamburg,Hamburg,2019-10-13
+C00988,Customer 0988,Consumer,Mannheim,Baden-Wuerttemberg,2022-03-13
+C00989,Customer 0989,Consumer,Nuremberg,Bavaria,2022-12-18
+C00990,Customer 0990,Consumer,Leipzig,Saxony,2021-11-08
+C00991,Customer 0991,Consumer,Cologne,North Rhine-Westphalia,2019-01-18
+C00992,Customer 0992,Corporate,Berlin,Berlin,2021-02-07
+C00993,Customer 0993,Corporate,Bremen,Bremen,2020-08-12
+C00994,Customer 0994,Corporate,Frankfurt,Hesse,2022-10-26
+C00995,Customer 0995,Corporate,Dusseldorf,North Rhine-Westphalia,2022-04-13
+C00996,Customer 0996,Small Business,Mannheim,Baden-Wuerttemberg,2021-10-06
+C00997,Customer 0997,Small Business,Hamburg,Hamburg,2019-07-13
+C00998,Customer 0998,Small Business,Frankfurt,Hesse,2020-05-16
+C00999,Customer 0999,Small Business,Dusseldorf,North Rhine-Westphalia,2021-09-14
+C01000,Customer 1000,Small Business,Bremen,Bremen,2022-02-10
+C01001,Customer 1001,Small Business,Mannheim,Baden-Wuerttemberg,2019-04-24
+C01002,Customer 1002,Corporate,Nuremberg,Bavaria,2022-05-30
+C01003,Customer 1003,Corporate,Stuttgart,Baden-Wuerttemberg,2023-08-29
+C01004,Customer 1004,Small Business,Bremen,Bremen,2021-08-04
+C01005,Customer 1005,Small Business,Hanover,Lower Saxony,2021-04-10
+C01006,Customer 1006,Small Business,Dortmund,North Rhine-Westphalia,2023-07-26
+C01007,Customer 1007,Consumer,Mannheim,Baden-Wuerttemberg,2022-07-11
+C01008,Customer 1008,Corporate,Leipzig,Saxony,2021-07-13
+C01009,Customer 1009,Consumer,Essen,North Rhine-Westphalia,2019-02-24
+C01010,Customer 1010,Corporate,Essen,North Rhine-Westphalia,2023-07-25
+C01011,Customer 1011,Small Business,Dusseldorf,North Rhine-Westphalia,2021-03-10
+C01012,Customer 1012,Corporate,Mannheim,Baden-Wuerttemberg,2021-02-16
+C01013,Customer 1013,Corporate,Mannheim,Baden-Wuerttemberg,2023-01-21
+C01014,Customer 1014,Corporate,Dortmund,North Rhine-Westphalia,2019-06-11
+C01015,Customer 1015,Small Business,Cologne,North Rhine-Westphalia,2022-11-04
+C01016,Customer 1016,Corporate,Nuremberg,Bavaria,2019-03-28
+C01017,Customer 1017,Consumer,Hanover,Lower Saxony,2019-02-24
+C01018,Customer 1018,Consumer,Essen,North Rhine-Westphalia,2023-02-08
+C01019,Customer 1019,Small Business,Essen,North Rhine-Westphalia,2022-04-16
+C01020,Customer 1020,Corporate,Munich,Bavaria,2022-11-15
+C01021,Customer 1021,Small Business,Bonn,North Rhine-Westphalia,2022-10-04
+C01022,Customer 1022,Small Business,Dortmund,North Rhine-Westphalia,2021-10-28
+C01023,Customer 1023,Consumer,Mannheim,Baden-Wuerttemberg,2021-04-12
+C01024,Customer 1024,Small Business,Dusseldorf,North Rhine-Westphalia,2019-11-09
+C01025,Customer 1025,Small Business,Dortmund,North Rhine-Westphalia,2021-01-28
+C01026,Customer 1026,Consumer,Dortmund,North Rhine-Westphalia,2020-03-18
+C01027,Customer 1027,Small Business,Cologne,North Rhine-Westphalia,2023-11-26
+C01028,Customer 1028,Consumer,Leipzig,Saxony,2019-11-24
+C01029,Customer 1029,Small Business,Hamburg,Hamburg,2021-12-13
+C01030,Customer 1030,Small Business,Leipzig,Saxony,2021-01-30
+C01031,Customer 1031,Consumer,Leipzig,Saxony,2022-06-16
+C01032,Customer 1032,Corporate,Cologne,North Rhine-Westphalia,2022-06-06
+C01033,Customer 1033,Small Business,Bremen,Bremen,2020-08-01
+C01034,Customer 1034,Consumer,Mannheim,Baden-Wuerttemberg,2021-12-10
+C01035,Customer 1035,Consumer,Frankfurt,Hesse,2023-06-21
+C01036,Customer 1036,Corporate,Stuttgart,Baden-Wuerttemberg,2023-06-16
+C01037,Customer 1037,Corporate,Mannheim,Baden-Wuerttemberg,2021-10-03
+C01038,Customer 1038,Corporate,Dusseldorf,North Rhine-Westphalia,2022-07-11
+C01039,Customer 1039,Corporate,Bremen,Bremen,2022-12-12
+C01040,Customer 1040,Consumer,Hamburg,Hamburg,2019-04-06
+C01041,Customer 1041,Small Business,Leipzig,Saxony,2022-01-16
+C01042,Customer 1042,Consumer,Hamburg,Hamburg,2022-01-06
+C01043,Customer 1043,Consumer,Dresden,Saxony,2022-08-04
+C01044,Customer 1044,Corporate,Hamburg,Hamburg,2022-02-17
+C01045,Customer 1045,Consumer,Mannheim,Baden-Wuerttemberg,2021-03-24
+C01046,Customer 1046,Consumer,Essen,North Rhine-Westphalia,2020-05-05
+C01047,Customer 1047,Corporate,Berlin,Berlin,2020-03-27
+C01048,Customer 1048,Corporate,Cologne,North Rhine-Westphalia,2023-03-04
+C01049,Customer 1049,Corporate,Essen,North Rhine-Westphalia,2019-06-14
+C01050,Customer 1050,Consumer,Mannheim,Baden-Wuerttemberg,2019-07-01
+C01051,Customer 1051,Corporate,Bonn,North Rhine-Westphalia,2020-04-13
+C01052,Customer 1052,Consumer,Dusseldorf,North Rhine-Westphalia,2021-06-28
+C01053,Customer 1053,Consumer,Bremen,Bremen,2021-01-04
+C01054,Customer 1054,Small Business,Bonn,North Rhine-Westphalia,2021-04-02
+C01055,Customer 1055,Small Business,Dortmund,North Rhine-Westphalia,2021-08-01
+C01056,Customer 1056,Consumer,Stuttgart,Baden-Wuerttemberg,2019-01-07
+C01057,Customer 1057,Corporate,Bremen,Bremen,2019-11-26
+C01058,Customer 1058,Consumer,Dusseldorf,North Rhine-Westphalia,2021-02-13
+C01059,Customer 1059,Corporate,Nuremberg,Bavaria,2023-08-24
+C01060,Customer 1060,Consumer,Bremen,Bremen,2019-05-31
+C01061,Customer 1061,Small Business,Nuremberg,Bavaria,2022-01-13
+C01062,Customer 1062,Consumer,Cologne,North Rhine-Westphalia,2019-05-27
+C01063,Customer 1063,Corporate,Frankfurt,Hesse,2023-07-06
+C01064,Customer 1064,Consumer,Bremen,Bremen,2022-11-05
+C01065,Customer 1065,Corporate,Berlin,Berlin,2021-07-03
+C01066,Customer 1066,Consumer,Nuremberg,Bavaria,2023-04-21
+C01067,Customer 1067,Corporate,Bonn,North Rhine-Westphalia,2022-08-01
+C01068,Customer 1068,Corporate,Bremen,Bremen,2020-11-30
+C01069,Customer 1069,Corporate,Berlin,Berlin,2019-03-23
+C01070,Customer 1070,Small Business,Hanover,Lower Saxony,2020-05-28
+C01071,Customer 1071,Consumer,Leipzig,Saxony,2021-03-25
+C01072,Customer 1072,Corporate,Cologne,North Rhine-Westphalia,2020-12-09
+C01073,Customer 1073,Consumer,Essen,North Rhine-Westphalia,2023-03-27
+C01074,Customer 1074,Small Business,Nuremberg,Bavaria,2021-01-15
+C01075,Customer 1075,Small Business,Essen,North Rhine-Westphalia,2021-10-19
+C01076,Customer 1076,Small Business,Cologne,North Rhine-Westphalia,2022-11-10
+C01077,Customer 1077,Corporate,Essen,North Rhine-Westphalia,2020-12-07
+C01078,Customer 1078,Consumer,Leipzig,Saxony,2020-04-15
+C01079,Customer 1079,Corporate,Frankfurt,Hesse,2022-02-16
+C01080,Customer 1080,Corporate,Frankfurt,Hesse,2020-01-31
+C01081,Customer 1081,Corporate,Hanover,Lower Saxony,2023-04-05
+C01082,Customer 1082,Small Business,Mannheim,Baden-Wuerttemberg,2019-09-18
+C01083,Customer 1083,Consumer,Dusseldorf,North Rhine-Westphalia,2021-03-15
+C01084,Customer 1084,Small Business,Munich,Bavaria,2021-07-22
+C01085,Customer 1085,Small Business,Bonn,North Rhine-Westphalia,2022-07-03
+C01086,Customer 1086,Consumer,Hanover,Lower Saxony,2023-10-24
+C01087,Customer 1087,Consumer,Cologne,North Rhine-Westphalia,2021-06-23
+C01088,Customer 1088,Small Business,Dusseldorf,North Rhine-Westphalia,2022-06-03
+C01089,Customer 1089,Consumer,Frankfurt,Hesse,2021-12-12
+C01090,Customer 1090,Small Business,Bremen,Bremen,2021-07-28
+C01091,Customer 1091,Consumer,Bonn,North Rhine-Westphalia,2023-03-04
+C01092,Customer 1092,Small Business,Dusseldorf,North Rhine-Westphalia,2023-03-10
+C01093,Customer 1093,Consumer,Mannheim,Baden-Wuerttemberg,2021-05-03
+C01094,Customer 1094,Consumer,Bonn,North Rhine-Westphalia,2022-10-19
+C01095,Customer 1095,Consumer,Bonn,North Rhine-Westphalia,2022-07-27
+C01096,Customer 1096,Corporate,Dresden,Saxony,2020-08-15
+C01097,Customer 1097,Small Business,Hamburg,Hamburg,2020-12-14
+C01098,Customer 1098,Small Business,Bonn,North Rhine-Westphalia,2022-03-27
+C01099,Customer 1099,Small Business,Essen,North Rhine-Westphalia,2020-09-23
+C01100,Customer 1100,Corporate,Berlin,Berlin,2019-02-28
+C01101,Customer 1101,Consumer,Dortmund,North Rhine-Westphalia,2023-10-17
+C01102,Customer 1102,Small Business,Dusseldorf,North Rhine-Westphalia,2019-05-08
+C01103,Customer 1103,Consumer,Munich,Bavaria,2021-01-05
+C01104,Customer 1104,Corporate,Dresden,Saxony,2020-12-21
+C01105,Customer 1105,Small Business,Munich,Bavaria,2022-02-12
+C01106,Customer 1106,Consumer,Hamburg,Hamburg,2022-05-17
+C01107,Customer 1107,Consumer,Mannheim,Baden-Wuerttemberg,2020-06-09
+C01108,Customer 1108,Corporate,Essen,North Rhine-Westphalia,2020-06-04
+C01109,Customer 1109,Consumer,Stuttgart,Baden-Wuerttemberg,2020-07-05
+C01110,Customer 1110,Corporate,Dresden,Saxony,2019-08-25
+C01111,Customer 1111,Corporate,Nuremberg,Bavaria,2022-07-28
+C01112,Customer 1112,Corporate,Nuremberg,Bavaria,2022-10-14
+C01113,Customer 1113,Small Business,Munich,Bavaria,2022-05-09
+C01114,Customer 1114,Small Business,Frankfurt,Hesse,2023-11-17
+C01115,Customer 1115,Consumer,Hanover,Lower Saxony,2022-07-25
+C01116,Customer 1116,Small Business,Stuttgart,Baden-Wuerttemberg,2022-06-12
+C01117,Customer 1117,Small Business,Nuremberg,Bavaria,2020-05-08
+C01118,Customer 1118,Small Business,Frankfurt,Hesse,2019-01-04
+C01119,Customer 1119,Consumer,Leipzig,Saxony,2020-10-27
+C01120,Customer 1120,Corporate,Berlin,Berlin,2020-03-17
+C01121,Customer 1121,Small Business,Bonn,North Rhine-Westphalia,2019-01-29
+C01122,Customer 1122,Small Business,Dresden,Saxony,2022-02-06
+C01123,Customer 1123,Consumer,Nuremberg,Bavaria,2020-09-01
+C01124,Customer 1124,Corporate,Leipzig,Saxony,2023-10-17
+C01125,Customer 1125,Consumer,Hanover,Lower Saxony,2021-03-15
+C01126,Customer 1126,Consumer,Dortmund,North Rhine-Westphalia,2019-03-16
+C01127,Customer 1127,Consumer,Cologne,North Rhine-Westphalia,2021-04-17
+C01128,Customer 1128,Small Business,Dresden,Saxony,2022-03-15
+C01129,Customer 1129,Consumer,Berlin,Berlin,2019-05-08
+C01130,Customer 1130,Consumer,Dusseldorf,North Rhine-Westphalia,2019-02-11
+C01131,Customer 1131,Small Business,Cologne,North Rhine-Westphalia,2022-10-11
+C01132,Customer 1132,Corporate,Hamburg,Hamburg,2019-02-10
+C01133,Customer 1133,Consumer,Hamburg,Hamburg,2021-07-22
+C01134,Customer 1134,Corporate,Hamburg,Hamburg,2019-02-03
+C01135,Customer 1135,Consumer,Bonn,North Rhine-Westphalia,2021-11-06
+C01136,Customer 1136,Consumer,Dusseldorf,North Rhine-Westphalia,2023-08-28
+C01137,Customer 1137,Small Business,Frankfurt,Hesse,2022-03-22
+C01138,Customer 1138,Consumer,Essen,North Rhine-Westphalia,2021-09-24
+C01139,Customer 1139,Small Business,Bremen,Bremen,2022-11-02
+C01140,Customer 1140,Consumer,Bremen,Bremen,2020-08-10
+C01141,Customer 1141,Consumer,Essen,North Rhine-Westphalia,2023-06-11
+C01142,Customer 1142,Corporate,Leipzig,Saxony,2023-07-11
+C01143,Customer 1143,Corporate,Essen,North Rhine-Westphalia,2019-12-08
+C01144,Customer 1144,Small Business,Hamburg,Hamburg,2019-01-27
+C01145,Customer 1145,Small Business,Stuttgart,Baden-Wuerttemberg,2022-08-03
+C01146,Customer 1146,Small Business,Dresden,Saxony,2020-10-07
+C01147,Customer 1147,Consumer,Mannheim,Baden-Wuerttemberg,2020-12-31
+C01148,Customer 1148,Small Business,Hanover,Lower Saxony,2019-06-17
+C01149,Customer 1149,Small Business,Nuremberg,Bavaria,2020-09-01
+C01150,Customer 1150,Small Business,Bremen,Bremen,2019-09-25
+C01151,Customer 1151,Corporate,Dresden,Saxony,2023-11-08
+C01152,Customer 1152,Corporate,Frankfurt,Hesse,2021-03-31
+C01153,Customer 1153,Consumer,Nuremberg,Bavaria,2020-03-30
+C01154,Customer 1154,Consumer,Mannheim,Baden-Wuerttemberg,2021-06-24
+C01155,Customer 1155,Corporate,Leipzig,Saxony,2023-09-05
+C01156,Customer 1156,Corporate,Frankfurt,Hesse,2022-11-25
+C01157,Customer 1157,Small Business,Hamburg,Hamburg,2021-07-10
+C01158,Customer 1158,Corporate,Dresden,Saxony,2021-09-07
+C01159,Customer 1159,Corporate,Frankfurt,Hesse,2023-02-08
+C01160,Customer 1160,Corporate,Leipzig,Saxony,2020-12-02
+C01161,Customer 1161,Corporate,Dusseldorf,North Rhine-Westphalia,2020-09-25
+C01162,Customer 1162,Corporate,Munich,Bavaria,2023-05-01
+C01163,Customer 1163,Consumer,Hanover,Lower Saxony,2023-05-19
+C01164,Customer 1164,Consumer,Dusseldorf,North Rhine-Westphalia,2019-05-10
+C01165,Customer 1165,Corporate,Dortmund,North Rhine-Westphalia,2021-10-16
+C01166,Customer 1166,Consumer,Hamburg,Hamburg,2022-10-18
+C01167,Customer 1167,Small Business,Dusseldorf,North Rhine-Westphalia,2023-09-25
+C01168,Customer 1168,Corporate,Dusseldorf,North Rhine-Westphalia,2021-03-29
+C01169,Customer 1169,Corporate,Dusseldorf,North Rhine-Westphalia,2020-11-23
+C01170,Customer 1170,Consumer,Essen,North Rhine-Westphalia,2022-08-08
+C01171,Customer 1171,Consumer,Dusseldorf,North Rhine-Westphalia,2022-10-26
+C01172,Customer 1172,Small Business,Cologne,North Rhine-Westphalia,2021-03-04
+C01173,Customer 1173,Consumer,Mannheim,Baden-Wuerttemberg,2019-01-29
+C01174,Customer 1174,Corporate,Dusseldorf,North Rhine-Westphalia,2019-05-29
+C01175,Customer 1175,Small Business,Leipzig,Saxony,2022-08-12
+C01176,Customer 1176,Corporate,Bremen,Bremen,2019-01-11
+C01177,Customer 1177,Corporate,Nuremberg,Bavaria,2023-03-16
+C01178,Customer 1178,Corporate,Hanover,Lower Saxony,2020-11-06
+C01179,Customer 1179,Corporate,Dortmund,North Rhine-Westphalia,2022-02-10
+C01180,Customer 1180,Corporate,Mannheim,Baden-Wuerttemberg,2019-07-06
+C01181,Customer 1181,Small Business,Cologne,North Rhine-Westphalia,2021-03-17
+C01182,Customer 1182,Corporate,Mannheim,Baden-Wuerttemberg,2021-01-13
+C01183,Customer 1183,Corporate,Dusseldorf,North Rhine-Westphalia,2022-06-04
+C01184,Customer 1184,Corporate,Bremen,Bremen,2022-08-26
+C01185,Customer 1185,Small Business,Hamburg,Hamburg,2019-04-08
+C01186,Customer 1186,Small Business,Leipzig,Saxony,2019-02-24
+C01187,Customer 1187,Consumer,Frankfurt,Hesse,2020-09-14
+C01188,Customer 1188,Small Business,Dortmund,North Rhine-Westphalia,2020-10-25
+C01189,Customer 1189,Corporate,Dresden,Saxony,2021-01-27
+C01190,Customer 1190,Consumer,Frankfurt,Hesse,2020-02-10
+C01191,Customer 1191,Consumer,Bremen,Bremen,2019-03-10
+C01192,Customer 1192,Small Business,Nuremberg,Bavaria,2022-08-28
+C01193,Customer 1193,Corporate,Leipzig,Saxony,2022-08-05
+C01194,Customer 1194,Corporate,Bremen,Bremen,2023-11-21
+C01195,Customer 1195,Small Business,Mannheim,Baden-Wuerttemberg,2023-04-21
+C01196,Customer 1196,Corporate,Mannheim,Baden-Wuerttemberg,2021-01-20
+C01197,Customer 1197,Small Business,Stuttgart,Baden-Wuerttemberg,2022-03-17
+C01198,Customer 1198,Consumer,Hanover,Lower Saxony,2023-01-30
+C01199,Customer 1199,Small Business,Frankfurt,Hesse,2023-10-29
+C01200,Customer 1200,Consumer,Mannheim,Baden-Wuerttemberg,2022-06-21

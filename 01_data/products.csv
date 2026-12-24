@@ -1,0 +1,91 @@
+Product_ID,Product_Name,Category,Subcategory,Unit_Cost_EUR,List_Price_EUR
+P0001,Chairs Product 001,Furniture,Chairs,4.9,6.77
+P0002,Laptops Product 002,Technology,Laptops,23.94,47.55
+P0003,Storage Product 003,Furniture,Storage,6.56,9.22
+P0004,Phones Product 004,Technology,Phones,15.05,25.53
+P0005,Desks Product 005,Furniture,Desks,14.14,19.35
+P0006,Phones Product 006,Technology,Phones,8.69,13.57
+P0007,Chairs Product 007,Furniture,Chairs,6.38,10.76
+P0008,Chairs Product 008,Furniture,Chairs,12.54,16.17
+P0009,Lighting Product 009,Furniture,Lighting,6.49,8.65
+P0010,Paper Product 010,Office Supplies,Paper,15.2,24.69
+P0011,Laptops Product 011,Technology,Laptops,14.98,30.3
+P0012,Laptops Product 012,Technology,Laptops,20.02,36.3
+P0013,Phones Product 013,Technology,Phones,92.58,130.27
+P0014,Binders Product 014,Office Supplies,Binders,17.4,33.21
+P0015,Paper Product 015,Office Supplies,Paper,10.18,20.7
+P0016,Phones Product 016,Technology,Phones,32.62,46.21
+P0017,Monitors Product 017,Technology,Monitors,11.53,17.07
+P0018,Binders Product 018,Office Supplies,Binders,3.78,5.87
+P0019,Monitors Product 019,Technology,Monitors,10.79,20.84
+P0020,Accessories Product 020,Technology,Accessories,21.63,45.18
+P0021,Paper Product 021,Office Supplies,Paper,12.43,23.24
+P0022,Binders Product 022,Office Supplies,Binders,14.71,19.31
+P0023,Lighting Product 023,Furniture,Lighting,3.94,5.14
+P0024,Accessories Product 024,Technology,Accessories,36.77,56.13
+P0025,Pens Product 025,Office Supplies,Pens,14.28,23.58
+P0026,Phones Product 026,Technology,Phones,23.64,43.88
+P0027,Binders Product 027,Office Supplies,Binders,20.54,34.3
+P0028,Storage Product 028,Furniture,Storage,10.87,17.54
+P0029,Laptops Product 029,Technology,Laptops,9.2,15.48
+P0030,Paper Product 030,Office Supplies,Paper,16.01,23.4
+P0031,Lighting Product 031,Furniture,Lighting,5.85,7.7
+P0032,Laptops Product 032,Technology,Laptops,30.24,41.94
+P0033,Pens Product 033,Office Supplies,Pens,11.89,23.67
+P0034,Pens Product 034,Office Supplies,Pens,17.06,24.03
+P0035,Pens Product 035,Office Supplies,Pens,19.19,38.6
+P0036,Laptops Product 036,Technology,Laptops,22.12,29.72
+P0037,Monitors Product 037,Technology,Monitors,40.47,80.2
+P0038,Laptops Product 038,Technology,Laptops,17.11,28.82
+P0039,Lighting Product 039,Furniture,Lighting,7.26,11.16
+P0040,Paper Product 040,Office Supplies,Paper,7.7,11.74
+P0041,Storage Product 041,Furniture,Storage,5.37,11.15
+P0042,Pens Product 042,Office Supplies,Pens,19.53,28.59
+P0043,Desks Product 043,Furniture,Desks,5.0,6.41
+P0044,Chairs Product 044,Furniture,Chairs,5.23,8.77
+P0045,Laptops Product 045,Technology,Laptops,26.12,37.97
+P0046,Phones Product 046,Technology,Phones,17.42,29.02
+P0047,Pens Product 047,Office Supplies,Pens,13.76,26.11
+P0048,Laptops Product 048,Technology,Laptops,10.67,19.94
+P0049,Desks Product 049,Furniture,Desks,19.55,33.34
+P0050,Laptops Product 050,Technology,Laptops,43.2,84.67
+P0051,Monitors Product 051,Technology,Monitors,51.35,64.91
+P0052,Storage Product 052,Furniture,Storage,14.59,21.05
+P0053,Organizers Product 053,Office Supplies,Organizers,12.12,19.13
+P0054,Pens Product 054,Office Supplies,Pens,5.46,7.46
+P0055,Desks Product 055,Furniture,Desks,7.42,13.44
+P0056,Pens Product 056,Office Supplies,Pens,12.25,21.09
+P0057,Storage Product 057,Furniture,Storage,7.55,15.2
+P0058,Binders Product 058,Office Supplies,Binders,8.06,14.41
+P0059,Accessories Product 059,Technology,Accessories,41.04,82.59
+P0060,Paper Product 060,Office Supplies,Paper,5.6,10.71
+P0061,Binders Product 061,Office Supplies,Binders,10.22,12.85
+P0062,Phones Product 062,Technology,Phones,32.01,58.07
+P0063,Phones Product 063,Technology,Phones,22.11,40.64
+P0064,Organizers Product 064,Office Supplies,Organizers,4.62,6.66
+P0065,Organizers Product 065,Office Supplies,Organizers,5.97,11.25
+P0066,Pens Product 066,Office Supplies,Pens,4.85,9.56
+P0067,Binders Product 067,Office Supplies,Binders,5.6,8.75
+P0068,Accessories Product 068,Technology,Accessories,21.76,31.71
+P0069,Paper Product 069,Office Supplies,Paper,14.63,26.14
+P0070,Binders Product 070,Office Supplies,Binders,7.91,13.27
+P0071,Chairs Product 071,Furniture,Chairs,4.16,7.75
+P0072,Accessories Product 072,Technology,Accessories,19.71,25.04
+P0073,Organizers Product 073,Office Supplies,Organizers,8.43,17.46
+P0074,Pens Product 074,Office Supplies,Pens,13.56,26.78
+P0075,Laptops Product 075,Technology,Laptops,35.7,54.24
+P0076,Phones Product 076,Technology,Phones,16.64,28.68
+P0077,Pens Product 077,Office Supplies,Pens,12.76,17.0
+P0078,Desks Product 078,Furniture,Desks,23.8,49.78
+P0079,Monitors Product 079,Technology,Monitors,35.93,67.54
+P0080,Organizers Product 080,Office Supplies,Organizers,9.28,17.14
+P0081,Lighting Product 081,Furniture,Lighting,14.85,28.79
+P0082,Binders Product 082,Office Supplies,Binders,6.47,13.11
+P0083,Storage Product 083,Furniture,Storage,19.9,35.87
+P0084,Binders Product 084,Office Supplies,Binders,9.06,17.45
+P0085,Binders Product 085,Office Supplies,Binders,4.79,6.37
+P0086,Storage Product 086,Furniture,Storage,3.95,5.06
+P0087,Lighting Product 087,Furniture,Lighting,3.37,5.9
+P0088,Monitors Product 088,Technology,Monitors,24.45,31.34
+P0089,Pens Product 089,Office Supplies,Pens,5.52,9.35
+P0090,Binders Product 090,Office Supplies,Binders,7.51,10.77

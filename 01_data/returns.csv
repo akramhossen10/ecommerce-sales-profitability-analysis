@@ -1,0 +1,209 @@
+Order_ID,Return_Reason,Return_Date
+O000018,Late delivery,2025-04-29
+O000026,Late delivery,2024-05-31
+O000028,Damaged,2023-05-28
+O000030,Damaged,2023-10-25
+O000031,No longer needed,2025-03-19
+O000079,Late delivery,2023-11-12
+O000089,Damaged,2024-07-24
+O000099,Late delivery,2023-10-09
+O000104,No longer needed,2024-04-23
+O000105,Damaged,2024-06-19
+O000129,Damaged,2024-04-20
+O000138,Damaged,2023-08-02
+O000165,Damaged,2024-12-30
+O000178,No longer needed,2024-08-12
+O000197,Damaged,2024-04-26
+O000218,No longer needed,2023-03-04
+O000231,No longer needed,2025-02-12
+O000248,Late delivery,2024-08-12
+O000255,No longer needed,2023-07-30
+O000272,No longer needed,2023-02-08
+O000274,Late delivery,2024-08-29
+O000280,Damaged,2024-02-18
+O000291,Damaged,2024-10-11
+O000312,Late delivery,2025-01-06
+O000328,Damaged,2025-07-02
+O000337,Damaged,2024-05-23
+O000347,Wrong item,2025-04-11
+O000359,Wrong item,2025-09-01
+O000366,No longer needed,2024-03-27
+O000380,Damaged,2023-05-02
+O000397,Wrong item,2024-09-27
+O000419,Late delivery,2023-08-02
+O000443,No longer needed,2023-10-13
+O000444,No longer needed,2023-10-06
+O000475,Damaged,2025-12-02
+O000483,Wrong item,2025-08-28
+O000512,Damaged,2025-06-26
+O000514,Wrong item,2024-06-28
+O000530,No longer needed,2024-04-07
+O000536,No longer needed,2024-03-30
+O000542,Late delivery,2023-12-28
+O000543,Damaged,2025-07-24
+O000588,Wrong item,2025-12-04
+O000590,No longer needed,2024-10-09
+O000631,No longer needed,2024-11-01
+O000642,Damaged,2023-07-27
+O000683,Damaged,2023-04-01
+O000704,Late delivery,2025-07-26
+O000709,Wrong item,2025-11-28
+O000728,Wrong item,2024-01-11
+O000761,Late delivery,2024-01-29
+O000780,Damaged,2024-12-13
+O000786,Late delivery,2025-09-22
+O000802,Damaged,2023-02-26
+O000803,No longer needed,2025-08-03
+O000818,No longer needed,2025-01-26
+O000842,No longer needed,2024-08-10
+O000846,Damaged,2023-11-12
+O000853,No longer needed,2023-01-18
+O000854,Damaged,2023-01-31
+O000867,Damaged,2025-02-16
+O000885,Damaged,2023-12-24
+O000894,No longer needed,2024-11-27
+O000906,Wrong item,2024-07-19
+O000916,Damaged,2024-05-27
+O000919,Damaged,2023-12-15
+O000921,Damaged,2025-04-26
+O000936,No longer needed,2025-07-12
+O000937,No longer needed,2023-01-27
+O000957,Wrong item,2023-04-04
+O000968,Late delivery,2023-11-27
+O001067,Wrong item,2025-08-31
+O001081,Late delivery,2024-08-26
+O001093,No longer needed,2023-12-10
+O001113,Wrong item,2025-06-17
+O001118,No longer needed,2024-02-02
+O001121,Damaged,2024-06-27
+O001137,No longer needed,2024-06-11
+O001151,Late delivery,2024-02-15
+O001194,Damaged,2025-06-03
+O001207,Wrong item,2023-03-14
+O001230,Wrong item,2024-06-30
+O001241,Wrong item,2025-03-31
+O001243,No longer needed,2024-08-26
+O001244,Damaged,2025-06-05
+O001258,Wrong item,2025-04-28
+O001276,No longer needed,2025-02-27
+O001293,No longer needed,2025-08-11
+O001329,No longer needed,2023-01-03
+O001365,Wrong item,2024-07-04
+O001421,No longer needed,2025-08-27
+O001449,Damaged,2024-08-15
+O001462,Damaged,2023-05-16
+O001472,Wrong item,2025-05-20
+O001489,No longer needed,2025-11-13
+O001491,Damaged,2025-01-01
+O001513,Damaged,2024-06-06
+O001515,No longer needed,2025-06-29
+O001550,Damaged,2025-03-08
+O001559,Late delivery,2024-05-17
+O001560,Late delivery,2023-09-10
+O001571,No longer needed,2025-06-25
+O001580,No longer needed,2023-01-10
+O001583,No longer needed,2023-04-20
+O001599,Damaged,2025-03-29
+O001608,Wrong item,2024-06-08
+O001634,No longer needed,2024-01-23
+O001636,No longer needed,2023-07-04
+O001654,Late delivery,2025-07-12
+O001659,Late delivery,2025-10-13
+O001664,Damaged,2025-11-03
+O001708,No longer needed,2023-07-19
+O001710,No longer needed,2023-02-08
+O001714,Late delivery,2025-06-13
+O001729,Damaged,2024-02-27
+O001736,No longer needed,2025-10-30
+O001742,Wrong item,2023-06-16
+O001767,Wrong item,2023-05-02
+O001798,Damaged,2025-01-15
+O001808,Late delivery,2024-01-09
+O001834,No longer needed,2023-08-23
+O001835,No longer needed,2023-10-16
+O001843,Damaged,2025-01-09
+O001859,No longer needed,2024-03-29
+O001864,Late delivery,2024-10-20
+O001914,Damaged,2025-11-30
+O001916,Late delivery,2025-08-24
+O001941,Wrong item,2024-01-09
+O001943,Late delivery,2024-07-04
+O001953,No longer needed,2025-10-01
+O001963,Wrong item,2024-04-22
+O002001,Wrong item,2023-08-01
+O002017,Damaged,2024-02-11
+O002023,Wrong item,2024-08-28
+O002029,No longer needed,2024-09-05
+O002054,Damaged,2024-08-05
+O002070,Late delivery,2023-01-27
+O002079,No longer needed,2024-09-20
+O002092,Late delivery,2023-12-09
+O002105,No longer needed,2023-08-02
+O002127,Wrong item,2025-07-04
+O002134,Damaged,2024-08-12
+O002135,Wrong item,2023-10-25
+O002151,No longer needed,2025-10-08
+O002172,Late delivery,2024-03-04
+O002179,Wrong item,2025-08-25
+O002190,Wrong item,2025-07-03
+O002194,No longer needed,2023-02-26
+O002225,No longer needed,2025-02-05
+O002235,Damaged,2025-06-01
+O002241,Wrong item,2025-04-18
+O002246,Late delivery,2024-07-17
+O002250,Late delivery,2024-12-27
+O002253,Wrong item,2023-01-06
+O002259,Late delivery,2024-01-01
+O002260,Late delivery,2025-01-24
+O002268,No longer needed,2025-10-21
+O002282,Wrong item,2024-03-03
+O002300,No longer needed,2024-02-05
+O002308,Damaged,2025-08-13
+O002336,No longer needed,2023-11-02
+O002368,No longer needed,2025-04-21
+O002390,Damaged,2023-04-16
+O002394,Late delivery,2024-01-01
+O002431,Damaged,2024-07-22
+O002433,Damaged,2025-03-12
+O002451,Wrong item,2024-11-08
+O002498,No longer needed,2024-01-05
+O002506,Damaged,2024-12-27
+O002532,Damaged,2024-12-17
+O002539,Damaged,2025-04-06
+O002568,Wrong item,2023-04-04
+O002575,Damaged,2024-09-17
+O002583,Wrong item,2023-06-20
+O002602,Damaged,2024-01-24
+O002661,Damaged,2023-04-13
+O002674,No longer needed,2025-10-07
+O002675,Wrong item,2023-07-14
+O002696,Wrong item,2025-05-21
+O002701,Damaged,2024-12-21
+O002733,Damaged,2025-08-22
+O002739,Late delivery,2025-09-03
+O002771,Wrong item,2023-08-18
+O002782,Late delivery,2023-12-29
+O002787,Wrong item,2023-02-14
+O002821,Wrong item,2023-07-02
+O002823,Late delivery,2024-05-27
+O002841,Late delivery,2024-04-08
+O002867,Wrong item,2023-10-15
+O002872,Damaged,2025-11-28
+O002877,No longer needed,2025-07-23
+O002881,No longer needed,2023-09-16
+O002882,Late delivery,2024-06-07
+O002889,Wrong item,2025-01-21
+O002931,Damaged,2025-11-17
+O002982,No longer needed,2024-10-20
+O002994,Damaged,2023-11-18
+O003020,Wrong item,2025-01-05
+O003028,Wrong item,2024-02-17
+O003047,Damaged,2024-04-05
+O003114,Late delivery,2023-12-07
+O003143,Wrong item,2023-08-18
+O003153,Late delivery,2024-01-03
+O003155,Wrong item,2024-03-11
+O003166,Late delivery,2025-05-09
+O003170,Wrong item,2024-03-26
+O003184,Late delivery,2024-05-23
+O003193,No longer needed,2023-03-05
